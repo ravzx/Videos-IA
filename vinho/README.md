@@ -1,6 +1,6 @@
 # Como vender um vinho de 10 mil reais?
 
-Vídeo vertical 1080x1920, 30 fps, 1:51, 7 cenas, narração com a voz Liam (ElevenLabs) e efeitos sonoros.
+Vídeo vertical 1080x1920, 30 fps, 1:38, 7 cenas, ritmo enxuto (sem pausas longas), narração com a voz Liam (ElevenLabs) e efeitos sonoros.
 
 - `vinho-10-mil.mp4`: versão com legenda
 - `vinho-10-mil-sem-legenda.mp4`: versão sem legenda

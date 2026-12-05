@@ -473,8 +473,8 @@ function scene5(t) {
 function counterCard(x, y, label, val, a, pop) {
   if (a <= 0) return;
   ctx.save(); ctx.globalAlpha *= a; ctx.translate(x, y); ctx.scale(pop, pop);
-  rrect(-330, -95, 660, 190, 24); ctx.fillStyle = 'rgba(26,6,12,0.95)'; ctx.fill(); ctx.strokeStyle = COL.accent; ctx.lineWidth = 4; ctx.stroke();
-  txt(val, 0, -10, 70, COL.accent, { w: 900 }); txt(label, 0, 58, 28, COL.muted, { w: 700 });
+  rrect(-360, -95, 720, 190, 24); ctx.fillStyle = 'rgba(26,6,12,0.95)'; ctx.fill(); ctx.strokeStyle = COL.accent; ctx.lineWidth = 4; ctx.stroke();
+  txt(val, 0, -10, 60, COL.accent, { w: 900 }); txt(label, 0, 58, 28, COL.muted, { w: 700 });
   ctx.restore();
 }
 function scene6(t) {
