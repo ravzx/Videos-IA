@@ -1158,7 +1158,7 @@ function richTokens(text) {
   if (cur.length) words.push(cur);
   return words;
 }
-const CAP = { size: 62, lh: 80, maxW: 800, cx: 480, bottom: 1460 };
+const CAP = { size: 50, lh: 64, maxW: 700, cx: 540, bottom: 1440 };
 function captions(t, list = CUES) {
   if (window.NOCAP) return;
   const c = list.find(c => t >= c.start - 0.05 && t < c.end + 0.12);
@@ -1169,7 +1169,7 @@ function captions(t, list = CUES) {
   if (!c) return;
   const a = clamp((t - c.start + 0.05) / 0.12) * clamp((c.end + 0.12 - t) / 0.1);
   const words = richTokens(c.text);
-  ctx.font = `800 ${CAP.size}px ${FONT}`;
+  ctx.font = `700 ${CAP.size}px ${FONT}`;
   const space = ctx.measureText(' ').width;
   const ww = words.map(w => w.reduce((s, p) => s + ctx.measureText(p.s).width, 0));
   const lines = []; let line = [], lw = 0;
@@ -1189,11 +1189,11 @@ function captions(t, list = CUES) {
     idx.forEach((wi, k) => {
       if (k) x += space;
       for (const p of words[wi]) {
-        ctx.lineWidth = 10; ctx.strokeStyle = 'rgba(2,14,18,0.85)'; ctx.lineJoin = 'round';
-        ctx.strokeText(p.s, x, y);
-        if (p.hl) { ctx.shadowColor = rgba(COL.accent, 0.55); ctx.shadowBlur = 16; }
-        ctx.fillStyle = p.hl ? COL.accent : '#ffffff'; ctx.fillText(p.s, x, y);
-        ctx.shadowBlur = 0;
+        // sombra discreta só pra leitura (sem contorno nem brilho)
+        ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 8; ctx.shadowOffsetY = 3;
+        ctx.font = `${p.hl ? 800 : 700} ${CAP.size}px ${FONT}`;
+        ctx.fillStyle = p.hl ? '#5fe6cf' : '#ffffff'; ctx.fillText(p.s, x, y);
+        ctx.shadowBlur = 0; ctx.shadowOffsetY = 0;
         x += ctx.measureText(p.s).width;
       }
     });

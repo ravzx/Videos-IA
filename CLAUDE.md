@@ -18,6 +18,7 @@ O público é brasileiro comum, que nunca pensou no assunto. Ao escrever ou adap
 - Deixar livres a faixa de baixo (~20%) e a lateral direita (interface do TikTok/Reels).
 - Legibilidade primeiro: nenhum texto cortado, coberto ou com caixa por cima.
 - Entregar duas versões: com legenda e sem legenda.
+- Legenda: centralizada na tela (x=540), ~50px, peso 700, palavras-chave em verde-água chapado, sem neon/brilho nem contorno grosso (só sombra discreta).
 
 ## Voz e som
 - Narração: ElevenLabs, voz **Liam** (`TX3LPaxmHKxFdv7VOQHJ`), `eleven_multilingual_v2`, speed 1.1.
