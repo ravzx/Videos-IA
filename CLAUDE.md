@@ -1,0 +1,28 @@
+# Vídeos IA — preferências do projeto
+
+Vídeos explicativos animados, verticais (1080x1920, 30 fps), para TikTok/Reels, em português do Brasil.
+O primeiro projeto está em `pix/` e serve de modelo (motor de animação, narração, efeitos, render).
+
+## Roteiro e narração: diga o óbvio
+O público é brasileiro comum, que nunca pensou no assunto. Ao escrever ou adaptar a fala:
+- **Nada de frase telegráfica ou lista solta.** Cada frase diz quem faz o quê, o que é a coisa e pra quem.
+  - Não: "Na hora volta: nome, banco, conta."
+  - Sim: "Na hora, volta direto pro seu banco uma ficha com o nome, o banco e a conta de quem vai receber."
+- Nomeie o sujeito e o objeto, mesmo que pareça repetitivo ("o seu banco", "o banco do seu amigo", "o dinheiro").
+- Ao citar uma sigla ou sistema, diga logo em seguida o que ele é e o que faz, em palavras simples.
+- Evite pronomes vagos ("ele", "isso", "lá") quando não estiver 100% claro a quem se referem.
+- Se o roteiro do usuário vier telegráfico, proponha a versão explicada antes de gerar a voz e mostre as mudanças.
+- Nunca invente números, estatísticas, porcentagens ou nomes de bancos: use só os do roteiro.
+
+## Formato
+- Deixar livres a faixa de baixo (~20%) e a lateral direita (interface do TikTok/Reels).
+- Legibilidade primeiro: nenhum texto cortado, coberto ou com caixa por cima.
+- Entregar duas versões: com legenda e sem legenda.
+
+## Voz e som
+- Narração: ElevenLabs, voz **Liam** (`TX3LPaxmHKxFdv7VOQHJ`), `eleven_multilingual_v2`, speed 1.1.
+  A chave já está no ambiente (proxy injeta `xi-api-key`). Plano gratuito: só vozes padrão via API.
+- Escrever números e siglas por extenso no texto falado (ex.: "ésse pê í", "trezentos e dezenove vírgula sete milhões").
+- Ajustar o tempo das cenas à fala real (não acelerar a voz); total entre 1:45 e 2:00.
+- Efeitos sonoros (ElevenLabs sound-generation) presos aos momentos visuais, abaixando quando a voz fala; áudio final em -14 LUFS.
+- Conferir a fala transcrevendo o áudio de volta (speech-to-text) e checar os níveis dos efeitos.
