@@ -1,0 +1,110 @@
+{
+ "pop": [
+  "bright playful bubble pop, short cartoon UI pop, clean",
+  0.5
+ ],
+ "ding": [
+  "soft positive app notification blip, single clean digital ding, modern UI",
+  0.6
+ ],
+ "whoosh": [
+  "fast clean airy swoosh transition, motion graphics whoosh, short",
+  0.8
+ ],
+ "whoosh_big": [
+  "long smooth cinematic camera zoom whoosh, airy rising swoosh, motion graphics transition",
+  2.0
+ ],
+ "sparkle": [
+  "soft magical sparkle shimmer trail, light chimes, short",
+  1.2
+ ],
+ "check": [
+  "satisfying confirmation checkmark UI sound, short positive blip",
+  0.5
+ ],
+ "counter": [
+  "fast digital counter number ticking rolling up, slot counter ticks",
+  1.6
+ ],
+ "typing": [
+  "chat typing indicator bubble sound, soft playful blips",
+  1.0
+ ],
+ "success": [
+  "bright success chime, approved, positive uplifting UI jingle, very short",
+  1.0
+ ],
+ "clunk": [
+  "wooden toy block dropping into a wooden box, clear close-up knock, single hit",
+  0.5
+ ],
+ "tap": [
+  "single crisp smartphone touchscreen tap, UI button press click, clean, dry, no background",
+  0.5
+ ],
+ "warning": [
+  "two short soft amber warning beeps, gentle alert, UI, not harsh",
+  1.0
+ ],
+ "stamp": [
+  "loud punchy rubber stamp hitting paper on a wooden desk, strong impact thud, close mic, cinematic hit",
+  0.9
+ ],
+ "paper": [
+  "large sheet of paper sliding onto a table with a soft rustle",
+  0.8
+ ],
+ "error": [
+  "short negative UI error buzz, denied, game wrong answer",
+  0.5
+ ],
+ "steps": [
+  "footsteps on a marble museum floor, calm walking, echo",
+  2.5
+ ],
+ "door": [
+  "heavy old wooden door opening and closing, creak",
+  1.5
+ ],
+ "dig": [
+  "shovel digging into dirt and soil, repeated scoops, underground",
+  2.5
+ ],
+ "hammer": [
+  "hammering a nail into wood, three hits, hanging a sign",
+  1.0
+ ],
+ "sack": [
+  "heavy sack of dirt dropped on the ground, thud with soil",
+  0.8
+ ],
+ "rope": [
+  "heavy plastic tubs dragged on dirt floor pulled by a rope, scraping",
+  2.5
+ ],
+ "vault": [
+  "heavy bank vault door opening, metal mechanism, deep creak",
+  2.0
+ ],
+ "siren": [
+  "police siren short burst, two wails",
+  1.5
+ ],
+ "truck": [
+  "big truck braking and stopping, air brakes hiss",
+  2.0
+ ],
+ "car_door": [
+  "car door opening, click and creak",
+  0.8
+ ],
+ "fall": [
+  "wooden sign falling on the ground, hollow wooden thud",
+  1.0
+ ],
+ "cash": [
+  "stack of paper money banknotes flipping and rustling",
+  1.2
+ ]
+}

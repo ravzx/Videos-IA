@@ -1,0 +1,387 @@
+[
+ {
+  "id": "s1",
+  "text": "Como tirar cento e sessenta milhões de reais do Banco Central? Fácil. Você aluga uma casa perto, abre uma loja de grama sintética e começa a cavar.",
+  "speech_end": 9.706,
+  "cues": [
+   {
+    "id": "c_como",
+    "part": 0,
+    "text": "Como tirar *160 milhões de reais*",
+    "start": 0.0,
+    "end": 2.206
+   },
+   {
+    "id": "c_como",
+    "part": 1,
+    "text": "do *Banco Central*?",
+    "start": 2.252,
+    "end": 3.065
+   },
+   {
+    "id": "c_facil",
+    "part": 0,
+    "text": "*Fácil.*",
+    "start": 3.762,
+    "end": 4.296
+   },
+   {
+    "id": "c_aluga",
+    "part": 0,
+    "text": "Você *aluga uma casa* perto,",
+    "start": 4.679,
+    "end": 6.269
+   },
+   {
+    "id": "c_aluga",
+    "part": 1,
+    "text": "abre uma loja de *grama sintética*",
+    "start": 6.478,
+    "end": 8.313
+   },
+   {
+    "id": "c_cavar",
+    "part": 0,
+    "text": "e começa a *cavar*.",
+    "start": 8.464,
+    "end": 9.706
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Parece piada. Mas isso aconteceu de verdade em Fortaleza, em agosto de dois mil e cinco. Foi o maior furto a banco da história do Brasil.",
+  "speech_end": 9.149,
+  "cues": [
+   {
+    "id": "c_piada",
+    "part": 0,
+    "text": "Parece piada.",
+    "start": 0.0,
+    "end": 0.906
+   },
+   {
+    "id": "c_fortaleza",
+    "part": 0,
+    "text": "Mas isso aconteceu de verdade em *Fortaleza*,",
+    "start": 1.289,
+    "end": 3.738
+   },
+   {
+    "id": "c_fortaleza",
+    "part": 1,
+    "text": "em *agosto de 2005*.",
+    "start": 3.913,
+    "end": 5.979
+   },
+   {
+    "id": "c_maior",
+    "part": 0,
+    "text": "Foi o *maior furto a banco*",
+    "start": 6.258,
+    "end": 7.732
+   },
+   {
+    "id": "c_maior",
+    "part": 1,
+    "text": "da história do Brasil.",
+    "start": 7.779,
+    "end": 9.149
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "Uns três meses antes, a quadrilha alugou uma casa a um quarteirão do Banco Central e montou uma empresa falsa de grama sintética, com placa na frente. Assim, ninguém estranhava o entra e sai de sacos de terra.",
+  "speech_end": 13.746,
+  "cues": [
+   {
+    "id": "c_meses",
+    "part": 0,
+    "text": "Uns *três meses antes*, a quadrilha alugou uma casa",
+    "start": 0.0,
+    "end": 3.158
+   },
+   {
+    "id": "c_meses",
+    "part": 1,
+    "text": "a *um quarteirão* do Banco Central",
+    "start": 3.228,
+    "end": 4.83
+   },
+   {
+    "id": "c_empresa",
+    "part": 0,
+    "text": "e montou uma *empresa falsa* de grama sintética,",
+    "start": 5.004,
+    "end": 7.593
+   },
+   {
+    "id": "c_empresa",
+    "part": 1,
+    "text": "com *placa na frente*.",
+    "start": 7.709,
+    "end": 8.835
+   },
+   {
+    "id": "c_sacos",
+    "part": 0,
+    "text": "Assim, ninguém estranhava",
+    "start": 9.648,
+    "end": 11.482
+   },
+   {
+    "id": "c_sacos",
+    "part": 1,
+    "text": "o entra e sai de *sacos de terra*.",
+    "start": 11.552,
+    "end": 13.746
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "Enquanto isso, lá dentro, eles cavavam um túnel de uns oitenta metros de comprimento e setenta centímetros de largura, que saía da casa e ia direto até embaixo do cofre.",
+  "speech_end": 10.96,
+  "cues": [
+   {
+    "id": "c_dentro",
+    "part": 0,
+    "text": "Enquanto isso, lá dentro,",
+    "start": 0.0,
+    "end": 1.324
+   },
+   {
+    "id": "c_dentro",
+    "part": 1,
+    "text": "eles cavavam um *túnel*",
+    "start": 1.474,
+    "end": 2.67
+   },
+   {
+    "id": "c_medidas",
+    "part": 0,
+    "text": "de uns *80 metros* de comprimento",
+    "start": 2.705,
+    "end": 4.772
+   },
+   {
+    "id": "c_medidas",
+    "part": 1,
+    "text": "e *70 centímetros* de largura,",
+    "start": 5.016,
+    "end": 7.14
+   },
+   {
+    "id": "c_cofre",
+    "part": 0,
+    "text": "que saía da casa e ia direto",
+    "start": 7.419,
+    "end": 9.381
+   },
+   {
+    "id": "c_cofre",
+    "part": 1,
+    "text": "até *embaixo do cofre*.",
+    "start": 9.404,
+    "end": 10.96
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "Eles entraram num fim de semana, com o banco fechado. Escolheram só notas de cinquenta reais que já estavam em circulação, porque essas não têm a numeração registrada e não dá pra rastrear. Foram mais de três toneladas de dinheiro puxadas pelo túnel.",
+  "speech_end": 15.604,
+  "cues": [
+   {
+    "id": "c_fds",
+    "part": 0,
+    "text": "Eles entraram num *fim de semana*,",
+    "start": 0.0,
+    "end": 1.707
+   },
+   {
+    "id": "c_fds",
+    "part": 1,
+    "text": "com o *banco fechado*.",
+    "start": 1.741,
+    "end": 2.972
+   },
+   {
+    "id": "c_notas",
+    "part": 0,
+    "text": "Escolheram só *notas de 50 reais*",
+    "start": 3.483,
+    "end": 5.712
+   },
+   {
+    "id": "c_notas",
+    "part": 1,
+    "text": "que já estavam *em circulação*,",
+    "start": 5.759,
+    "end": 7.326
+   },
+   {
+    "id": "c_rastrear",
+    "part": 0,
+    "text": "porque essas *não têm a numeração registrada*",
+    "start": 7.605,
+    "end": 9.927
+   },
+   {
+    "id": "c_rastrear",
+    "part": 1,
+    "text": "e não dá pra *rastrear*.",
+    "start": 10.077,
+    "end": 11.517
+   },
+   {
+    "id": "c_toneladas",
+    "part": 0,
+    "text": "Foram mais de *3 toneladas de dinheiro*",
+    "start": 12.214,
+    "end": 14.199
+   },
+   {
+    "id": "c_toneladas",
+    "part": 1,
+    "text": "puxadas pelo túnel.",
+    "start": 14.234,
+    "end": 15.604
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "O furto só foi descoberto na segunda-feira de manhã, quando os funcionários voltaram ao trabalho. No total, o Banco Central perdeu cento e sessenta e quatro vírgula sete milhões de reais.",
+  "speech_end": 11.378,
+  "cues": [
+   {
+    "id": "c_segunda",
+    "part": 0,
+    "text": "O furto só foi descoberto",
+    "start": 0.0,
+    "end": 1.707
+   },
+   {
+    "id": "c_segunda",
+    "part": 1,
+    "text": "na *segunda-feira de manhã*,",
+    "start": 1.741,
+    "end": 3.228
+   },
+   {
+    "id": "c_voltaram",
+    "part": 0,
+    "text": "quando os funcionários voltaram ao trabalho.",
+    "start": 3.402,
+    "end": 5.538
+   },
+   {
+    "id": "c_total",
+    "part": 0,
+    "text": "No total, o Banco Central perdeu",
+    "start": 5.863,
+    "end": 7.79
+   },
+   {
+    "id": "c_total",
+    "part": 1,
+    "text": "*164,7 milhões de reais*.",
+    "start": 7.86,
+    "end": 11.378
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "Só que gastar o dinheiro foi mais difícil que roubar. Um dos envolvidos comprou dez carros de uma vez e foi preso com seis milhões escondidos num deles. A Polícia Federal passou anos prendendo gente, e só uma parte do dinheiro foi recuperada.",
+  "speech_end": 15.093,
+  "cues": [
+   {
+    "id": "c_gastar",
+    "part": 0,
+    "text": "Só que *gastar o dinheiro*",
+    "start": 0.0,
+    "end": 1.08
+   },
+   {
+    "id": "c_gastar",
+    "part": 1,
+    "text": "foi mais difícil que roubar.",
+    "start": 1.115,
+    "end": 2.752
+   },
+   {
+    "id": "c_carros",
+    "part": 0,
+    "text": "Um dos envolvidos comprou *10 carros de uma vez*",
+    "start": 3.355,
+    "end": 5.875
+   },
+   {
+    "id": "c_preso",
+    "part": 0,
+    "text": "e foi preso com *6 milhões*",
+    "start": 5.921,
+    "end": 7.546
+   },
+   {
+    "id": "c_preso",
+    "part": 1,
+    "text": "escondidos num deles.",
+    "start": 7.79,
+    "end": 9.218
+   },
+   {
+    "id": "c_pf",
+    "part": 0,
+    "text": "A *Polícia Federal* passou *anos* prendendo gente,",
+    "start": 9.822,
+    "end": 12.434
+   },
+   {
+    "id": "c_parte",
+    "part": 0,
+    "text": "e só *uma parte* do dinheiro foi recuperada.",
+    "start": 12.643,
+    "end": 15.093
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "text": "Ou seja: cavaram oitenta metros de túnel e foram pegos comprando carro. Comenta o que você quer que eu explique no próximo.",
+  "speech_end": 7.616,
+  "cues": [
+   {
+    "id": "c_ouseja",
+    "part": 0,
+    "text": "Ou seja: cavaram *80 metros de túnel*",
+    "start": 0.0,
+    "end": 2.833
+   },
+   {
+    "id": "c_ouseja",
+    "part": 1,
+    "text": "e foram pegos *comprando carro*.",
+    "start": 2.984,
+    "end": 4.656
+   },
+   {
+    "id": "c_comenta",
+    "part": 0,
+    "text": "*Comenta* o que você quer",
+    "start": 5.097,
+    "end": 6.095
+   },
+   {
+    "id": "c_comenta",
+    "part": 1,
+    "text": "que eu explique no *próximo*.",
+    "start": 6.142,
+    "end": 7.616
+   }
+  ]
+ }
+]
