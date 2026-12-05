@@ -1,0 +1,324 @@
+[
+ {
+  "id": "s1",
+  "text": "Por que o Brasil usa uma tomada de três pinos que quase nenhum país adotou?",
+  "speech_end": 4.412,
+  "cues": [
+   {
+    "id": "c_q1",
+    "part": 0,
+    "text": "Por que o Brasil usa uma *tomada de 3 pinos*",
+    "start": 0.0,
+    "end": 2.508
+   },
+   {
+    "id": "c_q1",
+    "part": 1,
+    "text": "que quase nenhum país adotou?",
+    "start": 2.554,
+    "end": 4.412
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Nos anos oitenta, o Brasil tinha uns doze tipos de plugue e oito tipos de tomada. Cada casa tinha uma diferente. Pra ligar qualquer coisa, você precisava de um benjamim.",
+  "speech_end": 11.053,
+  "cues": [
+   {
+    "id": "c_80",
+    "part": 0,
+    "text": "Nos *anos 80*, o Brasil tinha uns *12 tipos de plugue*",
+    "start": 0.0,
+    "end": 3.529
+   },
+   {
+    "id": "c_80",
+    "part": 1,
+    "text": "e *8 tipos de tomada*.",
+    "start": 3.599,
+    "end": 5.259
+   },
+   {
+    "id": "c_casa",
+    "part": 0,
+    "text": "Cada casa tinha uma *diferente*.",
+    "start": 5.642,
+    "end": 7.535
+   },
+   {
+    "id": "c_benj",
+    "part": 0,
+    "text": "Pra ligar qualquer coisa,",
+    "start": 7.686,
+    "end": 9.067
+   },
+   {
+    "id": "c_benj",
+    "part": 1,
+    "text": "você precisava de um *benjamim*.",
+    "start": 9.195,
+    "end": 11.053
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "Isso era perigoso. O plugue ficava frouxo, com o metal pra fora. Dava choque e até incêndio.",
+  "speech_end": 5.526,
+  "cues": [
+   {
+    "id": "c_perigo",
+    "part": 0,
+    "text": "Isso era *perigoso*.",
+    "start": 0.0,
+    "end": 0.998
+   },
+   {
+    "id": "c_frouxo",
+    "part": 0,
+    "text": "O plugue ficava *frouxo*,",
+    "start": 1.149,
+    "end": 2.38
+   },
+   {
+    "id": "c_frouxo",
+    "part": 1,
+    "text": "com o *metal pra fora*.",
+    "start": 2.403,
+    "end": 3.483
+   },
+   {
+    "id": "c_choque",
+    "part": 0,
+    "text": "Dava *choque* e até *incêndio*.",
+    "start": 3.727,
+    "end": 5.526
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "Enquanto isso, uma comissão internacional desenhou uma tomada pra ser o padrão do mundo inteiro. Mas os outros países não quiseram trocar as tomadas deles. A ideia ficou no papel.",
+  "speech_end": 11.331,
+  "cues": [
+   {
+    "id": "c_comissao",
+    "part": 0,
+    "text": "Enquanto isso, uma *comissão internacional*",
+    "start": 0.0,
+    "end": 2.252
+   },
+   {
+    "id": "c_comissao",
+    "part": 1,
+    "text": "desenhou uma tomada",
+    "start": 2.322,
+    "end": 3.402
+   },
+   {
+    "id": "c_mundo",
+    "part": 0,
+    "text": "pra ser o *padrão do mundo inteiro*.",
+    "start": 3.448,
+    "end": 5.236
+   },
+   {
+    "id": "c_recusa",
+    "part": 0,
+    "text": "Mas os outros países *não quiseram trocar*",
+    "start": 5.933,
+    "end": 8.278
+   },
+   {
+    "id": "c_recusa",
+    "part": 1,
+    "text": "as tomadas deles.",
+    "start": 8.313,
+    "end": 9.381
+   },
+   {
+    "id": "c_papel",
+    "part": 0,
+    "text": "A ideia ficou *no papel*.",
+    "start": 9.764,
+    "end": 11.331
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "O Brasil pegou esse desenho e transformou no padrão brasileiro. Desde dois mil e dez, as fábricas só podem fazer aparelho com o plugue novo. E desde dois mil e onze, as lojas não vendem mais o antigo.",
+  "speech_end": 13.375,
+  "cues": [
+   {
+    "id": "c_pegou",
+    "part": 0,
+    "text": "O Brasil pegou esse desenho",
+    "start": 0.0,
+    "end": 1.602
+   },
+   {
+    "id": "c_pegou",
+    "part": 1,
+    "text": "e transformou no *padrão brasileiro*.",
+    "start": 1.776,
+    "end": 3.738
+   },
+   {
+    "id": "c_2010",
+    "part": 0,
+    "text": "Desde *2010*, as fábricas só podem fazer aparelho",
+    "start": 4.249,
+    "end": 7.895
+   },
+   {
+    "id": "c_2010",
+    "part": 1,
+    "text": "com o *plugue novo*.",
+    "start": 7.941,
+    "end": 9.009
+   },
+   {
+    "id": "c_2011",
+    "part": 0,
+    "text": "E desde *2011*, as lojas",
+    "start": 9.334,
+    "end": 11.726
+   },
+   {
+    "id": "c_2011",
+    "part": 1,
+    "text": "*não vendem mais o antigo*.",
+    "start": 11.796,
+    "end": 13.375
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "E ela tem esse formato por segurança. A tomada é afundada, então você não encosta no metal. E o pino do meio é o fio-terra: se o aparelho der defeito, a eletricidade vai pro chão, não pro seu corpo.",
+  "speech_end": 13.56,
+  "cues": [
+   {
+    "id": "c_formato",
+    "part": 0,
+    "text": "E ela tem esse formato por *segurança*.",
+    "start": 0.0,
+    "end": 2.113
+   },
+   {
+    "id": "c_afundada",
+    "part": 0,
+    "text": "A tomada é *afundada*,",
+    "start": 2.438,
+    "end": 3.831
+   },
+   {
+    "id": "c_afundada",
+    "part": 1,
+    "text": "então você não encosta no metal.",
+    "start": 3.947,
+    "end": 5.735
+   },
+   {
+    "id": "c_terra",
+    "part": 0,
+    "text": "E o pino do meio é o *fio-terra*:",
+    "start": 6.548,
+    "end": 8.522
+   },
+   {
+    "id": "c_defeito",
+    "part": 0,
+    "text": "se o aparelho der defeito,",
+    "start": 8.847,
+    "end": 10.263
+   },
+   {
+    "id": "c_defeito",
+    "part": 1,
+    "text": "a eletricidade vai *pro chão*,",
+    "start": 10.437,
+    "end": 12.086
+   },
+   {
+    "id": "c_defeito",
+    "part": 2,
+    "text": "não pro seu corpo.",
+    "start": 12.295,
+    "end": 13.56
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "Mas em muita casa, o buraco do meio não tem fio nenhum ligado atrás. O pino entra, mas o fio-terra não existe.",
+  "speech_end": 7.198,
+  "cues": [
+   {
+    "id": "c_buraco",
+    "part": 0,
+    "text": "Mas em muita casa, o buraco do meio",
+    "start": 0.0,
+    "end": 2.183
+   },
+   {
+    "id": "c_buraco",
+    "part": 1,
+    "text": "*não tem fio nenhum* ligado atrás.",
+    "start": 2.218,
+    "end": 3.901
+   },
+   {
+    "id": "c_naoexiste",
+    "part": 0,
+    "text": "O pino entra,",
+    "start": 4.18,
+    "end": 5.12
+   },
+   {
+    "id": "c_naoexiste",
+    "part": 1,
+    "text": "mas o *fio-terra não existe*.",
+    "start": 5.364,
+    "end": 7.198
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "text": "No fim, a tomada feita pro mundo inteiro virou quase só nossa. Comenta o que você quer que eu explique no próximo.",
+  "speech_end": 6.269,
+  "cues": [
+   {
+    "id": "c_fim",
+    "part": 0,
+    "text": "No fim, a tomada feita pro mundo inteiro",
+    "start": 0.0,
+    "end": 2.113
+   },
+   {
+    "id": "c_fim",
+    "part": 1,
+    "text": "virou *quase só nossa*.",
+    "start": 2.159,
+    "end": 3.448
+   },
+   {
+    "id": "c_comenta",
+    "part": 0,
+    "text": "*Comenta* o que você quer",
+    "start": 3.831,
+    "end": 4.772
+   },
+   {
+    "id": "c_comenta",
+    "part": 1,
+    "text": "que eu explique no *próximo*.",
+    "start": 4.818,
+    "end": 6.269
+   }
+  ]
+ }
+]

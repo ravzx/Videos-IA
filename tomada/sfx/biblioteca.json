@@ -1,0 +1,102 @@
+{
+ "whoosh": [
+  "fast clean airy swoosh transition, motion graphics whoosh, short",
+  0.8
+ ],
+ "whoosh_big": [
+  "long smooth cinematic camera zoom whoosh, airy rising swoosh, motion graphics transition",
+  2.0
+ ],
+ "pop": [
+  "bright playful bubble pop, short cartoon UI pop, clean",
+  0.5
+ ],
+ "ding": [
+  "soft positive app notification blip, single clean digital ding, modern UI",
+  0.6
+ ],
+ "stamp": [
+  "loud punchy rubber stamp hitting paper on a wooden desk, strong impact thud, close mic, cinematic hit",
+  0.9
+ ],
+ "sparkle": [
+  "soft magical sparkle shimmer trail, light chimes, short",
+  1.2
+ ],
+ "check": [
+  "satisfying confirmation checkmark UI sound, short positive blip",
+  0.5
+ ],
+ "counter": [
+  "fast digital counter number ticking rolling up, slot counter ticks",
+  1.6
+ ],
+ "typing": [
+  "chat typing indicator bubble sound, soft playful blips",
+  1.0
+ ],
+ "warning": [
+  "two short soft amber warning beeps, gentle alert, UI, not harsh",
+  1.0
+ ],
+ "success": [
+  "bright success chime, approved, positive uplifting UI jingle, very short",
+  1.0
+ ],
+ "clunk": [
+  "wooden toy block dropping into a wooden box, clear close-up knock, single hit",
+  0.5
+ ],
+ "tap": [
+  "single crisp smartphone touchscreen tap, UI button press click, clean, dry, no background",
+  0.5
+ ],
+ "buzz": [
+  "loose electrical plug buzzing hum with intermittent crackle, electrical arcing hum",
+  3.0
+ ],
+ "spark": [
+  "electric short circuit sparks crackling and snapping, zaps",
+  2.0
+ ],
+ "zap": [
+  "single sharp electric shock zap",
+  0.6
+ ],
+ "fire": [
+  "small fire igniting with a whoosh then crackling flames",
+  1.8
+ ],
+ "error": [
+  "short negative UI error buzz, denied, game wrong answer",
+  0.5
+ ],
+ "plug_in": [
+  "plastic plug pushed firmly into a wall socket, solid click",
+  0.5
+ ],
+ "paper": [
+  "large sheet of paper sliding onto a table with a soft rustle",
+  0.8
+ ],
+ "pen": [
+  "technical pen quickly drawing lines on paper, scratchy strokes",
+  2.0
+ ],
+ "globe": [
+  "soft airy spinning whoosh, rotating globe reveal, cinematic",
+  1.6
+ ],
+ "xray": [
+  "x-ray scanner electronic sweep hum, medical scanner",
+  2.0
+ ],
+ "current": [
+  "electric current flowing hum rising, energy surge travelling through a wire",
+  2.5
+ ],
+ "ground": [
+  "low electric discharge thump into the ground, deep bass zap",
+  0.9
+ ]
+}
