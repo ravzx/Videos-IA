@@ -1,0 +1,195 @@
+1
+00:00:00,150 --> 00:00:01,550
+Você mandou 50 reais pro seu amigo.
+
+2
+00:00:01,550 --> 00:00:03,480
+Parece que o dinheiro voou do seu celular pro dele.
+
+3
+00:00:03,480 --> 00:00:04,040
+Não voou.
+
+4
+00:00:04,040 --> 00:00:06,000
+Ele passou pelo Banco Central, em uns três segundos.
+
+5
+00:00:06,000 --> 00:00:06,750
+Olha o caminho.
+
+6
+00:00:07,150 --> 00:00:08,820
+Você digitou o celular dele.
+
+7
+00:00:08,820 --> 00:00:11,430
+Só que seu banco não sabe de quem é esse número.
+
+8
+00:00:11,430 --> 00:00:12,920
+Então pergunta pro DICT,
+
+9
+00:00:12,920 --> 00:00:16,310
+um cadastro do Banco Central que liga cada chave Pix a uma conta.
+
+10
+00:00:16,310 --> 00:00:18,260
+Na hora volta: nome, banco, conta.
+
+11
+00:00:18,260 --> 00:00:21,750
+É por isso que o nome do seu amigo aparece antes de você confirmar.
+
+12
+00:00:22,150 --> 00:00:24,040
+Você coloca a senha,
+
+13
+00:00:24,040 --> 00:00:27,000
+e agora seu banco desconfia de você.
+
+14
+00:00:27,000 --> 00:00:29,160
+Tem saldo? Tá no limite?
+
+15
+00:00:29,160 --> 00:00:30,910
+Isso parece golpe?
+
+16
+00:00:30,910 --> 00:00:34,750
+Se algo não bater, ele segura o Pix pra analisar.
+
+17
+00:00:35,150 --> 00:00:36,680
+Liberado, o pedido sai.
+
+18
+00:00:36,680 --> 00:00:38,790
+Mas não pela internet que você usa.
+
+19
+00:00:38,790 --> 00:00:41,500
+Vai por uma rede fechada do sistema financeiro,
+
+20
+00:00:41,500 --> 00:00:43,520
+assinado com certificado digital,
+
+21
+00:00:43,520 --> 00:00:45,730
+até o SPI, o sistema do Banco Central
+
+22
+00:00:45,730 --> 00:00:47,750
+que processa os Pix entre bancos.
+
+23
+00:00:48,150 --> 00:00:49,820
+E aqui tá o segredo.
+
+24
+00:00:49,820 --> 00:00:52,930
+Os bancos têm conta dentro do Banco Central.
+
+25
+00:00:52,930 --> 00:00:56,160
+O SPI olha a conta do seu banco: tem dinheiro?
+
+26
+00:00:56,160 --> 00:00:59,140
+Lá não pode ficar negativo nem um centavo.
+
+27
+00:00:59,140 --> 00:01:00,940
+Ele separa os 50 reais
+
+28
+00:01:00,940 --> 00:01:03,980
+e avisa o banco do seu amigo, que responde:
+
+29
+00:01:03,980 --> 00:01:05,540
+essa conta existe.
+
+30
+00:01:05,540 --> 00:01:08,280
+Aí o SPI tira 50 da conta do seu banco
+
+31
+00:01:08,280 --> 00:01:10,500
+e põe na conta do banco dele.
+
+32
+00:01:10,500 --> 00:01:11,750
+É definitivo.
+
+33
+00:01:12,150 --> 00:01:15,460
+O banco do seu amigo credita na conta dele
+
+34
+00:01:15,460 --> 00:01:17,590
+e dispara a notificação.
+
+35
+00:01:17,590 --> 00:01:18,910
+E tem prazo:
+
+36
+00:01:18,910 --> 00:01:21,100
+se passar de 40 segundos,
+
+37
+00:01:21,100 --> 00:01:23,750
+o próprio sistema cancela o Pix.
+
+38
+00:01:24,150 --> 00:01:26,070
+Agora multiplica isso.
+
+39
+00:01:26,070 --> 00:01:28,360
+No dia 6 de novembro de 2026
+
+40
+00:01:28,360 --> 00:01:31,300
+foram 319,7 milhões de Pix num dia só,
+
+41
+00:01:31,300 --> 00:01:33,660
+mais de 180 bilhões de reais.
+
+42
+00:01:33,660 --> 00:01:35,580
+E o sistema não fecha:
+
+43
+00:01:35,580 --> 00:01:37,750
+madrugada, domingo, Natal.
+
+44
+00:01:38,150 --> 00:01:41,520
+Ah, e se vocês dois usam o mesmo banco?
+
+45
+00:01:41,520 --> 00:01:45,170
+Aí o dinheiro nem passa pelo Banco Central.
+
+46
+00:01:45,170 --> 00:01:48,100
+O próprio banco tira de uma conta
+
+47
+00:01:48,100 --> 00:01:49,750
+e põe na outra.
+
+48
+00:01:50,150 --> 00:01:52,310
+Comenta o que você quer
+
+49
+00:01:52,310 --> 00:01:54,750
+que eu explique no próximo.
