@@ -1,0 +1,345 @@
+[
+ {
+  "id": "s1",
+  "text": "Como tiram petróleo do pré-sal?",
+  "speech_end": 1.765,
+  "cues": [
+   {
+    "id": "c_q1",
+    "part": 0,
+    "text": "Como tiram *petróleo*",
+    "start": 0.0,
+    "end": 0.987
+   },
+   {
+    "id": "c_q1",
+    "part": 1,
+    "text": "do *pré-sal*?",
+    "start": 1.022,
+    "end": 1.765
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Primeiro, onde ele fica. O pré-sal está no fundo do mar, no litoral do Sudeste. Só de água são uns dois mil metros. Depois vêm camadas de rocha e uma camada grossa de sal. O petróleo fica embaixo de tudo isso, a até sete mil metros da superfície.",
+  "speech_end": 16.904,
+  "cues": [
+   {
+    "id": "c_onde",
+    "part": 0,
+    "text": "Primeiro, *onde ele fica*.",
+    "start": 0.0,
+    "end": 1.567
+   },
+   {
+    "id": "c_sudeste",
+    "part": 0,
+    "text": "O pré-sal está no *fundo do mar*,",
+    "start": 2.078,
+    "end": 3.924
+   },
+   {
+    "id": "c_sudeste",
+    "part": 1,
+    "text": "no litoral do *Sudeste*.",
+    "start": 4.075,
+    "end": 5.445
+   },
+   {
+    "id": "c_agua",
+    "part": 0,
+    "text": "Só de água são uns *2 mil metros*.",
+    "start": 5.828,
+    "end": 8.104
+   },
+   {
+    "id": "c_camadas",
+    "part": 0,
+    "text": "Depois vêm camadas de *rocha*",
+    "start": 8.545,
+    "end": 10.205
+   },
+   {
+    "id": "c_camadas",
+    "part": 1,
+    "text": "e uma camada grossa de *sal*.",
+    "start": 10.24,
+    "end": 11.831
+   },
+   {
+    "id": "c_embaixo",
+    "part": 0,
+    "text": "O petróleo fica *embaixo de tudo isso*,",
+    "start": 12.214,
+    "end": 14.269
+   },
+   {
+    "id": "c_embaixo",
+    "part": 1,
+    "text": "a até *7 mil metros* da superfície.",
+    "start": 14.478,
+    "end": 16.904
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "E por que tem sal ali? Há mais de cem milhões de anos, quando a América do Sul se separou da África, a água do mar evaporou e deixou o sal. Essa camada virou uma tampa que prendeu o petróleo lá embaixo.",
+  "speech_end": 12.864,
+  "cues": [
+   {
+    "id": "c_porque",
+    "part": 0,
+    "text": "E por que tem *sal* ali?",
+    "start": 0.0,
+    "end": 1.254
+   },
+   {
+    "id": "c_100m",
+    "part": 0,
+    "text": "Há mais de *100 milhões de anos*,",
+    "start": 2.067,
+    "end": 3.808
+   },
+   {
+    "id": "c_100m",
+    "part": 1,
+    "text": "quando a *América do Sul* se separou da *África*,",
+    "start": 4.052,
+    "end": 6.304
+   },
+   {
+    "id": "c_evapora",
+    "part": 0,
+    "text": "a água do mar *evaporou*",
+    "start": 6.629,
+    "end": 7.988
+   },
+   {
+    "id": "c_evapora",
+    "part": 1,
+    "text": "e deixou o *sal*.",
+    "start": 8.069,
+    "end": 9.067
+   },
+   {
+    "id": "c_tampa",
+    "part": 0,
+    "text": "Essa camada virou uma *tampa*",
+    "start": 9.392,
+    "end": 10.948
+   },
+   {
+    "id": "c_tampa",
+    "part": 1,
+    "text": "que *prendeu o petróleo* lá embaixo.",
+    "start": 10.983,
+    "end": 12.864
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "Pra chegar lá, um navio-sonda fura o fundo do mar. A broca atravessa a rocha, atravessa o sal e chega no petróleo. Esse buraco é o poço.",
+  "speech_end": 9.52,
+  "cues": [
+   {
+    "id": "c_sonda",
+    "part": 0,
+    "text": "Pra chegar lá, um *navio-sonda*",
+    "start": 0.0,
+    "end": 1.962
+   },
+   {
+    "id": "c_sonda",
+    "part": 1,
+    "text": "fura o fundo do mar.",
+    "start": 2.078,
+    "end": 3.123
+   },
+   {
+    "id": "c_broca",
+    "part": 0,
+    "text": "A *broca* atravessa a *rocha*,",
+    "start": 3.506,
+    "end": 5.097
+   },
+   {
+    "id": "c_broca",
+    "part": 1,
+    "text": "atravessa o *sal*",
+    "start": 5.213,
+    "end": 6.037
+   },
+   {
+    "id": "c_broca",
+    "part": 2,
+    "text": "e chega no *petróleo*.",
+    "start": 6.246,
+    "end": 7.245
+   },
+   {
+    "id": "c_poco",
+    "part": 0,
+    "text": "Esse buraco é o *poço*.",
+    "start": 7.941,
+    "end": 9.52
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "Lá embaixo, o petróleo está sob muita pressão. Quando o poço abre, ele sobe sozinho por tubos que vão do fundo do mar até a superfície.",
+  "speech_end": 9.799,
+  "cues": [
+   {
+    "id": "c_pressao",
+    "part": 0,
+    "text": "Lá embaixo, o petróleo está",
+    "start": 0.0,
+    "end": 1.741
+   },
+   {
+    "id": "c_pressao",
+    "part": 1,
+    "text": "sob *muita pressão*.",
+    "start": 1.8,
+    "end": 2.995
+   },
+   {
+    "id": "c_sobe",
+    "part": 0,
+    "text": "Quando o poço abre, ele *sobe sozinho*",
+    "start": 4.11,
+    "end": 6.502
+   },
+   {
+    "id": "c_tubos",
+    "part": 0,
+    "text": "por *tubos* que vão do fundo do mar",
+    "start": 6.536,
+    "end": 8.22
+   },
+   {
+    "id": "c_tubos",
+    "part": 1,
+    "text": "até a *superfície*.",
+    "start": 8.499,
+    "end": 9.799
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "Lá em cima, quem recebe é um navio-plataforma chamado éfe pê ésse ó. Ele separa o petróleo do gás e da água, guarda o petróleo no casco e depois passa pra outros navios, que levam até o continente.",
+  "speech_end": 13.189,
+  "cues": [
+   {
+    "id": "c_fpso",
+    "part": 0,
+    "text": "Lá em cima, quem recebe é um *navio-plataforma*",
+    "start": 0.0,
+    "end": 2.844
+   },
+   {
+    "id": "c_fpso",
+    "part": 1,
+    "text": "chamado *FPSO*.",
+    "start": 2.879,
+    "end": 4.795
+   },
+   {
+    "id": "c_separa",
+    "part": 0,
+    "text": "Ele *separa* o petróleo",
+    "start": 5.178,
+    "end": 6.316
+   },
+   {
+    "id": "c_separa",
+    "part": 1,
+    "text": "do *gás* e da *água*,",
+    "start": 6.351,
+    "end": 7.535
+   },
+   {
+    "id": "c_casco",
+    "part": 0,
+    "text": "guarda o petróleo *no casco*",
+    "start": 7.744,
+    "end": 9.242
+   },
+   {
+    "id": "c_navios",
+    "part": 0,
+    "text": "e depois passa pra *outros navios*,",
+    "start": 9.369,
+    "end": 11.366
+   },
+   {
+    "id": "c_navios",
+    "part": 1,
+    "text": "que levam até o *continente*.",
+    "start": 11.54,
+    "end": 13.189
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "E isso não é pouca coisa. Em maio de dois mil e vinte e seis, o pré-sal foi responsável por oitenta vírgula cinco por cento de todo o petróleo e gás produzidos no Brasil.",
+  "speech_end": 11.517,
+  "cues": [
+   {
+    "id": "c_pouco",
+    "part": 0,
+    "text": "E isso *não é pouca coisa*.",
+    "start": 0.0,
+    "end": 1.463
+   },
+   {
+    "id": "c_805",
+    "part": 0,
+    "text": "Em *maio de 2026*, o pré-sal foi responsável",
+    "start": 2.159,
+    "end": 6.153
+   },
+   {
+    "id": "c_805",
+    "part": 1,
+    "text": "por *80,5%* de todo o petróleo e gás",
+    "start": 6.188,
+    "end": 10.136
+   },
+   {
+    "id": "c_805",
+    "part": 2,
+    "text": "produzidos no Brasil.",
+    "start": 10.205,
+    "end": 11.517
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "text": "Comenta o que você quer que eu explique no próximo.",
+  "speech_end": 2.647,
+  "cues": [
+   {
+    "id": "c_comenta",
+    "part": 0,
+    "text": "*Comenta* o que você quer",
+    "start": 0.0,
+    "end": 1.091
+   },
+   {
+    "id": "c_comenta",
+    "part": 1,
+    "text": "que eu explique no *próximo*.",
+    "start": 1.149,
+    "end": 2.647
+   }
+  ]
+ }
+]

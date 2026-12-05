@@ -1,0 +1,98 @@
+{
+ "whoosh": [
+  "fast clean airy swoosh transition, motion graphics whoosh, short",
+  0.8
+ ],
+ "whoosh_big": [
+  "long smooth cinematic camera zoom whoosh, airy rising swoosh, motion graphics transition",
+  2.0
+ ],
+ "pop": [
+  "bright playful bubble pop, short cartoon UI pop, clean",
+  0.5
+ ],
+ "ding": [
+  "soft positive app notification blip, single clean digital ding, modern UI",
+  0.6
+ ],
+ "sparkle": [
+  "soft magical sparkle shimmer trail, light chimes, short",
+  1.2
+ ],
+ "check": [
+  "satisfying confirmation checkmark UI sound, short positive blip",
+  0.5
+ ],
+ "counter": [
+  "fast digital counter number ticking rolling up, slot counter ticks",
+  1.6
+ ],
+ "typing": [
+  "chat typing indicator bubble sound, soft playful blips",
+  1.0
+ ],
+ "warning": [
+  "two short soft amber warning beeps, gentle alert, UI, not harsh",
+  1.0
+ ],
+ "success": [
+  "bright success chime, approved, positive uplifting UI jingle, very short",
+  1.0
+ ],
+ "clunk": [
+  "wooden toy block dropping into a wooden box, clear close-up knock, single hit",
+  0.5
+ ],
+ "tap": [
+  "single crisp smartphone touchscreen tap, UI button press click, clean, dry, no background",
+  0.5
+ ],
+ "xray": [
+  "x-ray scanner electronic sweep hum, medical scanner",
+  2.0
+ ],
+ "current": [
+  "electric current flowing hum rising, energy surge travelling through a wire",
+  2.5
+ ],
+ "ocean": [
+  "calm open ocean waves ambience, gentle sea swell, wind, offshore",
+  3.0
+ ],
+ "dive": [
+  "underwater plunge, splash then muffled bubbles, diving into the sea",
+  2.0
+ ],
+ "bubbles": [
+  "underwater bubbles rising, muffled deep sea",
+  1.5
+ ],
+ "drill": [
+  "heavy mechanical rotary drill grinding through rock, deep motor",
+  2.5
+ ],
+ "rumble": [
+  "deep low tectonic earth rumble, ground moving slowly",
+  2.5
+ ],
+ "steam": [
+  "water evaporating, soft steam hiss sizzle",
+  2.0
+ ],
+ "oil_flow": [
+  "thick liquid gushing upward through a metal pipe, flowing pressure",
+  2.5
+ ],
+ "pressure": [
+  "rising pressure hiss building up, valve under pressure",
+  1.5
+ ],
+ "horn": [
+  "distant large ship horn, single short blast",
+  1.5
+ ],
+ "machinery": [
+  "offshore industrial platform machinery hum, pumps",
+  2.5
+ ]
+}
