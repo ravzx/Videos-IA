@@ -8,7 +8,7 @@ const tmp = out + '.parts'; fs.mkdirSync(tmp, { recursive: true });
 async function worker(w, browser) {
   const a = Math.floor(N * w / NW), b = Math.floor(N * (w + 1) / NW);
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
-  await page.goto('file://' + path.resolve(__dirname, '../index.html') + '?render=1');
+  await page.goto('file://' + path.resolve(__dirname, '../index.html') + '?render=1' + (process.env.NOCAP ? '&nocap' : ''));
   await page.evaluate(() => window.READY);
   const part = `${tmp}/p${w}.mp4`;
   const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',

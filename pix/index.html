@@ -23,6 +23,7 @@
 <script>
 (function () {
   const q = new URLSearchParams(location.search);
+  if (q.has('nocap')) window.NOCAP = true;
   if (q.has('render')) { document.body.classList.add('render'); window.READY = document.fonts.ready; return; }
   let start = null, offset = parseFloat(q.get('t') || '0'), paused = true, pausedAt = offset;
   const now = () => performance.now() / 1000;

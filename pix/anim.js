@@ -1159,6 +1159,7 @@ function richTokens(text) {
 }
 const CAP = { size: 62, lh: 80, maxW: 800, cx: 480, bottom: 1460 };
 function captions(t) {
+  if (window.NOCAP) return;
   const c = CUES.find(c => t >= c.start - 0.05 && t < c.end + 0.12);
   // fundo suave (degradê) atrás da legenda
   const g = ctx.createLinearGradient(0, 1080, 0, 1560);

@@ -5,6 +5,7 @@
 | Arquivo | O que é |
 |---|---|
 | `pix-por-dentro.mp4` | Vídeo final renderizado (sem áudio), com legenda queimada |
+| `pix-por-dentro-sem-legenda.mp4` | Mesmo vídeo, sem legenda (`NOCAP=1 node tools/render.js ...` / `index.html?nocap`) |
 | `roteiro-narracao.md` | Roteiro da narração com minutagem de cada frase |
 | `legendas.srt` | Mesmos tempos em SRT (importa no CapCut) |
 | `index.html` | Versão HTML da animação, em tela cheia (pra gravar a tela ou revisar) |
