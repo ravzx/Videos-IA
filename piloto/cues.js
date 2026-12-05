@@ -40,7 +40,7 @@ const SCENES = [
   { id: 's7', start: 92, end: 100, lines: [
     ['c_ouseja', 'Ou seja: o maior golpe dele | não foi fingir ser piloto.'],
     ['c_fingiu', 'Foi *fingir que fingiu*.'],
-    ['c_comenta', '*Comenta* o que você quer | que eu explique no *próximo*.'],
+    ['c_comenta', 'Me *segue aqui* | se quiser ver *mais histórias como essa*.'],
   ]},
 ];
 function buildCues() {

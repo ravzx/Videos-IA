@@ -432,12 +432,17 @@ function scene7(t) {
   const fa = eo(seg(t, tf, tf + 0.4)) * (1 - seg(t, tc - 0.2, tc + 0.1));
   pill('foi fingir que fingiu', 480, 450, { alpha: fa, pop: eback(fa), size: 48, tail: false, col: COL.accent });
   const b = seg(t, tc, tc + 0.5);
-  if (b > 0) {
-    ctx.save(); ctx.translate(690, 430); const k = eback(b); ctx.scale(k, k);
-    rrect(-150, -85, 300, 170, 40); ctx.fillStyle = COL.accent; ctx.fill();
-    ctx.beginPath(); ctx.moveTo(-90, 80); ctx.lineTo(-130, 140); ctx.lineTo(-30, 80); ctx.closePath(); ctx.fill();
-    for (let i = 0; i < 3; i++) { const bob = Math.max(0, Math.sin(t * 6 - i * 0.9)) * 12; ctx.beginPath(); ctx.arc(-60 + i * 60, -bob, 20, 0, 7); ctx.fillStyle = '#0b1226'; ctx.fill(); }
+  if (b > 0) { // botão de seguir
+    const on = t > VOP('c_comenta', 1) - 0.1, pr = seg(t, VOP('c_comenta', 1) - 0.2, VOP('c_comenta', 1));
+    ctx.save(); ctx.translate(480, 450); const kk = eback(b) * (1 - 0.08 * Math.sin(pr * Math.PI)); ctx.scale(kk, kk);
+    rrect(-190, -60, 380, 120, 60); ctx.fillStyle = on ? '#1b2a4a' : COL.accent; ctx.fill(); ctx.lineWidth = 5; ctx.strokeStyle = COL.accent; ctx.stroke();
+    if (on) { check(-132, 0, 20, COL.accent, 9); txt('SEGUINDO', 22, 3, 42, COL.accent, { w: 900, ls: 1 }); }
+    else { ctx.fillStyle = '#0b1226'; ctx.fillRect(-128, -6, 44, 12); ctx.fillRect(-112, -22, 12, 44); txt('SEGUIR', 30, 3, 48, '#0b1226', { w: 900, ls: 2 }); }
+    // mãozinha tocando
+    const hx = 120 + 40 * (1 - eo(seg(t, tc + 0.3, VOP('c_comenta', 1) - 0.2))), hy = 50 + 40 * (1 - eo(seg(t, tc + 0.3, VOP('c_comenta', 1) - 0.2))) - 10 * pr;
+    ctx.globalAlpha *= seg(t, tc + 0.3, tc + 0.6); ctx.fillStyle = '#e2d3c3'; ctx.beginPath(); ctx.ellipse(hx + 30, hy + 55, 34, 40, -0.3, 0, 7); ctx.fill(); rrect(hx - 4, hy, 22, 60, 11); ctx.fill();
     ctx.restore();
+    sparkles(480, 450, 230, t, seg(t, VOP('c_comenta', 1), VOP('c_comenta', 1) + 0.4));
   }
 }
 

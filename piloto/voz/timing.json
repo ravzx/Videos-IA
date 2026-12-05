@@ -323,43 +323,43 @@
  },
  {
   "id": "s7",
-  "text": "Ou seja: o maior golpe dele não foi fingir ser piloto. Foi fingir que fingiu. Comenta o que você quer que eu explique no próximo.",
-  "speech_end": 7.755,
+  "text": "Ou seja: o maior golpe dele não foi fingir ser piloto. Foi fingir que fingiu. Me segue aqui se quiser ver mais histórias como essa.",
+  "speech_end": 8.963,
   "cues": [
    {
     "id": "c_ouseja",
     "part": 0,
     "text": "Ou seja: o maior golpe dele",
     "start": 0.0,
-    "end": 1.881
+    "end": 2.136
    },
    {
     "id": "c_ouseja",
     "part": 1,
     "text": "não foi fingir ser piloto.",
-    "start": 1.927,
-    "end": 3.437
+    "start": 2.194,
+    "end": 3.82
    },
    {
     "id": "c_fingiu",
     "part": 0,
     "text": "Foi *fingir que fingiu*.",
-    "start": 3.715,
-    "end": 4.899
+    "start": 4.145,
+    "end": 5.538
    },
    {
     "id": "c_comenta",
     "part": 0,
-    "text": "*Comenta* o que você quer",
-    "start": 5.143,
-    "end": 6.177
+    "text": "Me *segue aqui*",
+    "start": 6.235,
+    "end": 6.966
    },
    {
     "id": "c_comenta",
     "part": 1,
-    "text": "que eu explique no *próximo*.",
-    "start": 6.223,
-    "end": 7.755
+    "text": "se quiser ver *mais histórias como essa*.",
+    "start": 7.047,
+    "end": 8.963
    }
   ]
  }

@@ -32,6 +32,6 @@ e(T('c_federal') - 0.3, 'whoosh', -12); [0, 2, 4, 6, 8].forEach(i => e(VOP('c_fe
 e(T('c_menos') - 0.2, 'crash', -8); e(T('c_menos') + 1.0, 'crack', -6);
 // cena 7
 e(92.05, 'whoosh', -13); e(92.9, 'drop', -6); e(VOP('c_ouseja', 1) - 0.1, 'pop', -11); e(T('c_fingiu'), 'ding', -8);
-e(T('c_comenta'), 'pop', -7); e(T('c_comenta') + 0.5, 'typing', -11);
+e(T('c_comenta'), 'pop', -9); e(VOP('c_comenta', 1) - 0.1, 'tap', -6); e(VOP('c_comenta', 1), 'success', -10);
 fs.writeFileSync(__dirname + '/../sfx/eventos.json', JSON.stringify(E.map(([t, n, d]) => [+unwarp(t).toFixed(3), n, d])));
 console.log(E.length, 'efeitos');

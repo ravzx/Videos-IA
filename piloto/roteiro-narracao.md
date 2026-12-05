@@ -1,6 +1,6 @@
 # Roteiro de narração — "Como fingir ser piloto de avião?"
 
-Vídeo: 1:42.5, 30 fps, 1080x1920. Tom de conversa, ritmo rápido.
+Vídeo: 1:43.2, 30 fps, 1080x1920. Tom de conversa, ritmo rápido.
 Narração já gerada (ElevenLabs, voz Liam) em `voz/`. Os tempos abaixo são os da fala no vídeo final.
 O arquivo `legendas.srt` tem os mesmos tempos (dá pra importar no CapCut).
 
@@ -86,15 +86,15 @@ Texto corrido: Só que, em 2020, um escritor chamado Alan Logan foi atrás de re
 
 Texto corrido: A parte verdadeira é bem menor. Em 1970, com 22 anos, ele se vestiu de piloto por uns três meses e visitou faculdades dizendo que estava recrutando comissárias de bordo, enquanto passava cheques falsos. O caso federal ligado à companhia aérea envolvia 10 cheques, somando menos de 1.500 dólares.
 
-## Cena 7 — Fechamento (1:34.2–1:42.5)
+## Cena 7 — Fechamento (1:34.2–1:43.2)
 
 | Início | Fim | Fala |
 |---|---|---|
-| 1:34.4 | 1:36.3 | Ou seja: o maior golpe dele |
-| 1:36.3 | 1:38.0 | não foi fingir ser piloto. |
-| 1:38.1 | 1:39.5 | Foi fingir que fingiu. |
-| 1:39.5 | 1:40.6 | Comenta o que você quer |
-| 1:40.6 | 1:42.4 | que eu explique no próximo. |
+| 1:34.4 | 1:36.6 | Ou seja: o maior golpe dele |
+| 1:36.6 | 1:38.4 | não foi fingir ser piloto. |
+| 1:38.5 | 1:40.1 | Foi fingir que fingiu. |
+| 1:40.1 | 1:41.0 | Me segue aqui |
+| 1:41.0 | 1:43.1 | se quiser ver mais histórias como essa. |
 
-Texto corrido: Ou seja: o maior golpe dele não foi fingir ser piloto. Foi fingir que fingiu. Comenta o que você quer que eu explique no próximo.
+Texto corrido: Ou seja: o maior golpe dele não foi fingir ser piloto. Foi fingir que fingiu. Me segue aqui se quiser ver mais histórias como essa.
 
