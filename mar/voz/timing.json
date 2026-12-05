@@ -1,0 +1,401 @@
+[
+ {
+  "id": "s1",
+  "text": "Por que o mar é salgado e o rio não?",
+  "speech_end": 1.95,
+  "cues": [
+   {
+    "id": "c_porque",
+    "part": 0,
+    "text": "Por que o *mar* é *salgado*",
+    "start": 0.0,
+    "end": 1.115
+   },
+   {
+    "id": "c_porque",
+    "part": 1,
+    "text": "e o *rio* não?",
+    "start": 1.138,
+    "end": 1.95
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Tudo começa na chuva. Quando a chuva cai, ela se mistura com o gás carbônico do ar, que é o mesmo gás que a gente solta quando respira. Com isso, a água da chuva fica levemente ácida. É bem pouquinho, nada que faça mal pra você.",
+  "speech_end": 15.604,
+  "cues": [
+   {
+    "id": "c_comeca",
+    "part": 0,
+    "text": "Tudo começa na *chuva*.",
+    "start": 0.0,
+    "end": 1.393
+   },
+   {
+    "id": "c_cai",
+    "part": 0,
+    "text": "Quando a chuva cai, ela se mistura",
+    "start": 1.997,
+    "end": 3.971
+   },
+   {
+    "id": "c_cai",
+    "part": 1,
+    "text": "com o *gás carbônico* do ar,",
+    "start": 4.017,
+    "end": 5.526
+   },
+   {
+    "id": "c_gas",
+    "part": 0,
+    "text": "que é o mesmo gás",
+    "start": 5.735,
+    "end": 6.653
+   },
+   {
+    "id": "c_gas",
+    "part": 1,
+    "text": "que a gente solta quando *respira*.",
+    "start": 6.711,
+    "end": 8.348
+   },
+   {
+    "id": "c_acida",
+    "part": 0,
+    "text": "Com isso, a água da chuva",
+    "start": 8.858,
+    "end": 10.635
+   },
+   {
+    "id": "c_acida",
+    "part": 1,
+    "text": "fica *levemente ácida*.",
+    "start": 10.681,
+    "end": 12.202
+   },
+   {
+    "id": "c_pouco",
+    "part": 0,
+    "text": "É bem pouquinho,",
+    "start": 13.015,
+    "end": 13.862
+   },
+   {
+    "id": "c_pouco",
+    "part": 1,
+    "text": "nada que faça *mal pra você*.",
+    "start": 13.955,
+    "end": 15.604
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "Essa chuva cai nas rochas e, aos poucos, vai desmanchando pedacinhos delas. Junto saem o sal e outros minerais que estavam presos dentro da pedra. A água da chuva escorre pelo chão e leva esse sal até os rios.",
+  "speech_end": 13.839,
+  "cues": [
+   {
+    "id": "c_rochas",
+    "part": 0,
+    "text": "Essa chuva cai nas *rochas* e, aos poucos,",
+    "start": 0.0,
+    "end": 2.461
+   },
+   {
+    "id": "c_rochas",
+    "part": 1,
+    "text": "vai *desmanchando pedacinhos* delas.",
+    "start": 2.577,
+    "end": 4.76
+   },
+   {
+    "id": "c_sal",
+    "part": 0,
+    "text": "Junto saem o *sal* e outros *minerais*",
+    "start": 5.201,
+    "end": 7.454
+   },
+   {
+    "id": "c_sal",
+    "part": 1,
+    "text": "que estavam presos dentro da pedra.",
+    "start": 7.5,
+    "end": 9.369
+   },
+   {
+    "id": "c_escorre",
+    "part": 0,
+    "text": "A água da chuva escorre pelo chão",
+    "start": 9.752,
+    "end": 11.61
+   },
+   {
+    "id": "c_escorre",
+    "part": 1,
+    "text": "e leva esse sal até os *rios*.",
+    "start": 11.656,
+    "end": 13.839
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "Então a água do rio também tem sal. Só que é muito pouco, e a chuva fica jogando água doce no rio o tempo todo. Por isso a água do rio continua doce.",
+  "speech_end": 9.567,
+  "cues": [
+   {
+    "id": "c_tambem",
+    "part": 0,
+    "text": "Então a água do rio",
+    "start": 0.0,
+    "end": 0.952
+   },
+   {
+    "id": "c_tambem",
+    "part": 1,
+    "text": "*também tem sal*.",
+    "start": 1.01,
+    "end": 2.032
+   },
+   {
+    "id": "c_pouco2",
+    "part": 0,
+    "text": "Só que é *muito pouco*,",
+    "start": 2.276,
+    "end": 3.587
+   },
+   {
+    "id": "c_doce",
+    "part": 0,
+    "text": "e a chuva fica jogando *água doce*",
+    "start": 3.831,
+    "end": 5.619
+   },
+   {
+    "id": "c_doce",
+    "part": 1,
+    "text": "no rio o tempo todo.",
+    "start": 5.666,
+    "end": 6.803
+   },
+   {
+    "id": "c_continua",
+    "part": 0,
+    "text": "Por isso a água do rio",
+    "start": 7.047,
+    "end": 8.359
+   },
+   {
+    "id": "c_continua",
+    "part": 1,
+    "text": "*continua doce*.",
+    "start": 8.406,
+    "end": 9.567
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "O rio deságua no mar e leva o sal junto. E no mar acontece a parte importante: o sol esquenta a água, a água evapora e vira nuvem. Mas o sal não evapora. O sal fica no mar.",
+  "speech_end": 14.629,
+  "cues": [
+   {
+    "id": "c_desagua",
+    "part": 0,
+    "text": "O rio deságua no *mar*",
+    "start": 0.0,
+    "end": 1.289
+   },
+   {
+    "id": "c_desagua",
+    "part": 1,
+    "text": "e leva o sal junto.",
+    "start": 1.335,
+    "end": 2.543
+   },
+   {
+    "id": "c_importante",
+    "part": 0,
+    "text": "E no mar acontece",
+    "start": 3.053,
+    "end": 4.331
+   },
+   {
+    "id": "c_importante",
+    "part": 1,
+    "text": "a *parte importante*:",
+    "start": 4.365,
+    "end": 5.561
+   },
+   {
+    "id": "c_sol",
+    "part": 0,
+    "text": "o *sol* esquenta a água,",
+    "start": 5.886,
+    "end": 7.605
+   },
+   {
+    "id": "c_sol",
+    "part": 1,
+    "text": "a água *evapora* e vira *nuvem*.",
+    "start": 7.779,
+    "end": 10.205
+   },
+   {
+    "id": "c_naoevapora",
+    "part": 0,
+    "text": "Mas o *sal não evapora*.",
+    "start": 10.716,
+    "end": 12.504
+   },
+   {
+    "id": "c_fica",
+    "part": 0,
+    "text": "O sal *fica no mar*.",
+    "start": 12.945,
+    "end": 14.629
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "Isso vem acontecendo há milhões de anos. A água vai e volta, mas o sal só chega e nunca sai. Por isso o sal foi se acumulando até o mar ficar salgado.",
+  "speech_end": 10.449,
+  "cues": [
+   {
+    "id": "c_milhoes",
+    "part": 0,
+    "text": "Isso vem acontecendo",
+    "start": 0.0,
+    "end": 0.998
+   },
+   {
+    "id": "c_milhoes",
+    "part": 1,
+    "text": "há *milhões de anos*.",
+    "start": 1.022,
+    "end": 2.276
+   },
+   {
+    "id": "c_vai",
+    "part": 0,
+    "text": "A água vai e volta,",
+    "start": 2.601,
+    "end": 4.331
+   },
+   {
+    "id": "c_vai",
+    "part": 1,
+    "text": "mas o sal só *chega* e *nunca sai*.",
+    "start": 4.447,
+    "end": 6.745
+   },
+   {
+    "id": "c_acumulando",
+    "part": 0,
+    "text": "Por isso o sal foi se *acumulando*",
+    "start": 7.07,
+    "end": 8.789
+   },
+   {
+    "id": "c_acumulando",
+    "part": 1,
+    "text": "até o mar ficar *salgado*.",
+    "start": 8.812,
+    "end": 10.449
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "E é muito sal. Se desse pra tirar todo o sal do mar e espalhar por cima dos continentes, ia formar uma camada de mais de cento e cinquenta metros de altura. Mais ou menos a altura de um prédio de quarenta andares.",
+  "speech_end": 12.678,
+  "cues": [
+   {
+    "id": "c_muito",
+    "part": 0,
+    "text": "E é *muito sal*.",
+    "start": 0.0,
+    "end": 1.022
+   },
+   {
+    "id": "c_tirar",
+    "part": 0,
+    "text": "Se desse pra tirar todo o sal do mar",
+    "start": 1.463,
+    "end": 3.32
+   },
+   {
+    "id": "c_tirar",
+    "part": 1,
+    "text": "e espalhar por cima dos *continentes*,",
+    "start": 3.39,
+    "end": 5.248
+   },
+   {
+    "id": "c_camada",
+    "part": 0,
+    "text": "ia formar uma camada",
+    "start": 5.457,
+    "end": 6.536
+   },
+   {
+    "id": "c_camada",
+    "part": 1,
+    "text": "de *mais de 150 metros* de altura.",
+    "start": 6.583,
+    "end": 9.091
+   },
+   {
+    "id": "c_predio",
+    "part": 0,
+    "text": "Mais ou menos a altura",
+    "start": 9.694,
+    "end": 10.774
+   },
+   {
+    "id": "c_predio",
+    "part": 1,
+    "text": "de um *prédio de 40 andares*.",
+    "start": 10.82,
+    "end": 12.678
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "text": "Ou seja: o rio é só o caminhão que leva o sal pro mar. Me segue aqui se quiser ver mais histórias como essa.",
+  "speech_end": 6.223,
+  "cues": [
+   {
+    "id": "c_ouseja",
+    "part": 0,
+    "text": "Ou seja: o rio é só o *caminhão*",
+    "start": 0.0,
+    "end": 2.148
+   },
+   {
+    "id": "c_ouseja",
+    "part": 1,
+    "text": "que leva o sal pro mar.",
+    "start": 2.194,
+    "end": 3.332
+   },
+   {
+    "id": "c_comenta",
+    "part": 0,
+    "text": "Me *segue aqui*",
+    "start": 3.576,
+    "end": 4.203
+   },
+   {
+    "id": "c_comenta",
+    "part": 1,
+    "text": "se quiser ver *mais histórias como essa*.",
+    "start": 4.261,
+    "end": 6.223
+   }
+  ]
+ }
+]
