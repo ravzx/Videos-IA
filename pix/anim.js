@@ -1158,9 +1158,9 @@ function richTokens(text) {
   return words;
 }
 const CAP = { size: 62, lh: 80, maxW: 800, cx: 480, bottom: 1460 };
-function captions(t) {
+function captions(t, list = CUES) {
   if (window.NOCAP) return;
-  const c = CUES.find(c => t >= c.start - 0.05 && t < c.end + 0.12);
+  const c = list.find(c => t >= c.start - 0.05 && t < c.end + 0.12);
   // fundo suave (degradê) atrás da legenda
   const g = ctx.createLinearGradient(0, 1080, 0, 1560);
   g.addColorStop(0, 'rgba(3,18,22,0)'); g.addColorStop(0.35, 'rgba(3,18,22,0.72)'); g.addColorStop(0.8, 'rgba(3,18,22,0.72)'); g.addColorStop(1, 'rgba(3,18,22,0)');
@@ -1202,8 +1202,21 @@ function captions(t) {
 }
 
 /* ---------------- render ---------------- */
-function render(t) {
-  t = clamp(t, 0, DUR);
+// Com narração (vo.js): o tempo do vídeo é remapeado para que cada fala
+// caia exatamente no momento visual correspondente do roteiro original.
+const HAS_VO = typeof VO !== 'undefined' && !/[?&]novo/.test(location.search);
+const TOTAL = HAS_VO ? VO.total : DUR;
+function warp(tn) {
+  const k = VO.knots;
+  if (tn <= k[0][0]) return k[0][1];
+  for (let i = 0; i < k.length - 1; i++) {
+    if (tn < k[i + 1][0]) return lerp(k[i][1], k[i + 1][1], (tn - k[i][0]) / (k[i + 1][0] - k[i][0]));
+  }
+  return k[k.length - 1][1];
+}
+function render(tn) {
+  tn = clamp(tn, 0, TOTAL);
+  const t = HAS_VO ? warp(tn) : tn;
   screenT(); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
   updateCamera(t);
   background(t);
@@ -1215,10 +1228,10 @@ function render(t) {
   labels(t);
   hud(t);
   sceneTitle(t);
-  captions(t);
+  if (HAS_VO) captions(tn, VO.cues); else captions(t);
   // fade de entrada/saída
-  const f = Math.max(1 - seg(t, 0, 0.15), seg(t, DUR - 0.3, DUR));
+  const f = Math.max(1 - seg(tn, 0, 0.15), seg(tn, TOTAL - 0.3, TOTAL));
   if (f > 0) { ctx.fillStyle = `rgba(3,18,22,${f})`; ctx.fillRect(0, 0, W, H); }
 }
 window.render = render;
-window.DUR = DUR; window.FPS = FPS;
+window.DUR = TOTAL; window.FPS = FPS;

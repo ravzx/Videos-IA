@@ -19,6 +19,7 @@
 <canvas id="c" width="1080" height="1920"></canvas>
 <div id="hint"><b>Clique para começar</b><span>F = tela cheia · Espaço = pausar · ← → = voltar/avançar 5 s · R = reiniciar</span></div>
 <script src="cues.js"></script>
+<script src="vo.js"></script>
 <script src="anim.js"></script>
 <script>
 (function () {
@@ -27,7 +28,7 @@
   if (q.has('render')) { document.body.classList.add('render'); window.READY = document.fonts.ready; return; }
   let start = null, offset = parseFloat(q.get('t') || '0'), paused = true, pausedAt = offset;
   const now = () => performance.now() / 1000;
-  const cur = () => paused ? pausedAt : Math.min(DUR, now() - start);
+  const cur = () => paused ? pausedAt : Math.min(window.DUR, now() - start);
   function loop() { render(cur()); requestAnimationFrame(loop); }
   document.fonts.ready.then(() => { render(offset); loop(); });
   function play() { start = now() - pausedAt; paused = false; }
@@ -35,7 +36,7 @@
   addEventListener('keydown', e => {
     if (e.key === ' ') { if (paused) play(); else { pausedAt = cur(); paused = true; } }
     else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-      const d = e.key === 'ArrowRight' ? 5 : -5; const c = Math.max(0, Math.min(DUR, cur() + d));
+      const d = e.key === 'ArrowRight' ? 5 : -5; const c = Math.max(0, Math.min(window.DUR, cur() + d));
       pausedAt = c; if (!paused) start = now() - c;
     } else if (e.key === 'r' || e.key === 'R') { pausedAt = 0; start = now(); }
     else if (e.key === 'f' || e.key === 'F') { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); }

@@ -3,7 +3,8 @@ const { chromium } = require('playwright');
 const { spawn } = require('child_process');
 const path = require('path'); const fs = require('fs');
 const out = path.resolve(process.argv[2] || 'out.mp4');
-const NW = +(process.argv[3] || 4), FPS = 30, DUR = 115, N = DUR * FPS;
+const NW = +(process.argv[3] || 4), FPS = 30;
+let N;
 const tmp = out + '.parts'; fs.mkdirSync(tmp, { recursive: true });
 async function worker(w, browser) {
   const a = Math.floor(N * w / NW), b = Math.floor(N * (w + 1) / NW);
@@ -24,6 +25,7 @@ async function worker(w, browser) {
 }
 (async () => {
   const browser = await chromium.launch();
+  { const pg = await browser.newPage(); await pg.goto('file://' + path.resolve(__dirname, '../index.html') + '?render=1'); N = Math.round(await pg.evaluate(() => window.DUR) * FPS); await pg.close(); }
   const parts = await Promise.all([...Array(NW).keys()].map(w => worker(w, browser)));
   await browser.close();
   fs.writeFileSync(`${tmp}/list.txt`, parts.map(p => `file '${p}'`).join('\n'));

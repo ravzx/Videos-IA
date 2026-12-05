@@ -4,8 +4,8 @@
 
 | Arquivo | O que é |
 |---|---|
-| `pix-por-dentro.mp4` | Vídeo final renderizado (sem áudio), com legenda queimada |
-| `pix-por-dentro-sem-legenda.mp4` | Mesmo vídeo, sem legenda (`NOCAP=1 node tools/render.js ...` / `index.html?nocap`) |
+| `pix-por-dentro.mp4` | Vídeo final (1:59) com narração (ElevenLabs, voz Liam) e legenda |
+| `pix-por-dentro-sem-legenda.mp4` | Mesmo vídeo com narração, sem legenda (`NOCAP=1 node tools/render.js ...` / `index.html?nocap`) |
 | `roteiro-narracao.md` | Roteiro da narração com minutagem de cada frase |
 | `legendas.srt` | Mesmos tempos em SRT (importa no CapCut) |
 | `index.html` | Versão HTML da animação, em tela cheia (pra gravar a tela ou revisar) |
@@ -23,3 +23,10 @@ node tools/render.js pix-por-dentro.mp4 4
 node tools/srt.js     # regenera legendas.srt e roteiro-narracao.md
 ```
 Para mudar texto/tempo de uma fala, edite `cues.js` (as animações acompanham os tempos das falas).
+
+## Narração
+`voz/` tem o áudio de cada cena e `voz/timing.json` o tempo de cada fala. `vo.js` (gerado por `tools/build_vo.js`)
+remapeia o tempo da animação pra que cada momento visual caia na frase certa.
+Refazer tudo: `python3 tools/voice.py <scenes.json> voz` → `node tools/build_vo.js` → `node tools/srt.js` →
+`node tools/render.js mudo.mp4` → `tools/mix.sh mudo.mp4 pix-por-dentro.mp4`.
+`index.html?novo` toca a versão com os tempos do roteiro original.
