@@ -1,0 +1,106 @@
+{
+ "pop": [
+  "bright playful bubble pop, short cartoon UI pop, clean",
+  0.5
+ ],
+ "ding": [
+  "soft positive app notification blip, single clean digital ding, modern UI",
+  0.6
+ ],
+ "whoosh": [
+  "fast clean airy swoosh transition, motion graphics whoosh, short",
+  0.8
+ ],
+ "whoosh_big": [
+  "long smooth cinematic camera zoom whoosh, airy rising swoosh, motion graphics transition",
+  2.0
+ ],
+ "sparkle": [
+  "soft magical sparkle shimmer trail, light chimes, short",
+  1.2
+ ],
+ "check": [
+  "satisfying confirmation checkmark UI sound, short positive blip",
+  0.5
+ ],
+ "counter": [
+  "fast digital counter number ticking rolling up, slot counter ticks",
+  1.6
+ ],
+ "typing": [
+  "chat typing indicator bubble sound, soft playful blips",
+  1.0
+ ],
+ "success": [
+  "bright success chime, approved, positive uplifting UI jingle, very short",
+  1.0
+ ],
+ "clunk": [
+  "wooden toy block dropping into a wooden box, clear close-up knock, single hit",
+  0.5
+ ],
+ "tap": [
+  "single crisp smartphone touchscreen tap, UI button press click, clean, dry, no background",
+  0.5
+ ],
+ "warning": [
+  "two short soft amber warning beeps, gentle alert, UI, not harsh",
+  1.0
+ ],
+ "stamp": [
+  "loud punchy rubber stamp hitting paper on a wooden desk, strong impact thud, close mic, cinematic hit",
+  0.9
+ ],
+ "paper": [
+  "large sheet of paper sliding onto a table with a soft rustle",
+  0.8
+ ],
+ "pen": [
+  "technical pen quickly drawing lines on paper, scratchy strokes",
+  2.0
+ ],
+ "error": [
+  "short negative UI error buzz, denied, game wrong answer",
+  0.5
+ ],
+ "whistle": [
+  "cheerful casual whistling tune, a man whistling while walking, short",
+  2.5
+ ],
+ "steps": [
+  "footsteps on a marble museum floor, calm walking, echo",
+  2.5
+ ],
+ "door": [
+  "heavy old wooden door opening and closing, creak",
+  1.5
+ ],
+ "clock": [
+  "fast clock ticking, time passing quickly, ticks speeding up",
+  2.0
+ ],
+ "alarm": [
+  "old fashioned alarm bell ringing, short urgent alert",
+  1.5
+ ],
+ "train": [
+  "steam train passing by, chugging and whistle",
+  3.0
+ ],
+ "phone": [
+  "old rotary telephone ringing, vintage bell ring",
+  1.5
+ ],
+ "shutter": [
+  "many smartphone camera shutter clicks, crowd taking photos",
+  2.0
+ ],
+ "crowd": [
+  "museum crowd murmur, people talking quietly, indoor",
+  3.0
+ ],
+ "glass": [
+  "installing a large glass pane, glass clink and soft knock",
+  1.0
+ ]
+}

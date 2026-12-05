@@ -1,0 +1,394 @@
+[
+ {
+  "id": "s1",
+  "text": "Como roubar a Mona Lisa? Simples. Você entra no museu, tira o quadro da parede, coloca debaixo do braço e sai andando.",
+  "speech_end": 8.313,
+  "cues": [
+   {
+    "id": "c_como",
+    "part": 0,
+    "text": "Como roubar a *Mona Lisa*?",
+    "start": 0.0,
+    "end": 1.451
+   },
+   {
+    "id": "c_simples",
+    "part": 0,
+    "text": "*Simples.*",
+    "start": 2.264,
+    "end": 2.949
+   },
+   {
+    "id": "c_entra",
+    "part": 0,
+    "text": "Você *entra no museu*,",
+    "start": 3.228,
+    "end": 4.331
+   },
+   {
+    "id": "c_entra",
+    "part": 1,
+    "text": "tira o quadro da parede,",
+    "start": 4.54,
+    "end": 5.77
+   },
+   {
+    "id": "c_braco",
+    "part": 0,
+    "text": "coloca *debaixo do braço*",
+    "start": 6.014,
+    "end": 7.338
+   },
+   {
+    "id": "c_braco",
+    "part": 1,
+    "text": "e *sai andando*.",
+    "start": 7.372,
+    "end": 8.313
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Parece piada. Mas foi exatamente assim que a Mona Lisa foi roubada em mil novecentos e onze. Sem arma, sem alarme e sem ninguém perceber.",
+  "speech_end": 9.706,
+  "cues": [
+   {
+    "id": "c_piada",
+    "part": 0,
+    "text": "Parece piada.",
+    "start": 0.0,
+    "end": 0.917
+   },
+   {
+    "id": "c_1911",
+    "part": 0,
+    "text": "Mas foi *exatamente assim*",
+    "start": 1.614,
+    "end": 2.937
+   },
+   {
+    "id": "c_1911",
+    "part": 1,
+    "text": "que a Mona Lisa foi roubada em *1911*.",
+    "start": 2.995,
+    "end": 6.235
+   },
+   {
+    "id": "c_sem",
+    "part": 0,
+    "text": "Sem arma, sem alarme",
+    "start": 6.56,
+    "end": 8.046
+   },
+   {
+    "id": "c_sem",
+    "part": 1,
+    "text": "e *sem ninguém perceber*.",
+    "start": 8.127,
+    "end": 9.706
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "O ladrão se chamava Vincenzo Peruggia. Ele era um italiano que já tinha trabalhado no Louvre, o museu onde o quadro ficava em Paris. Ele tinha até ajudado a montar a caixa de vidro que protegia a Mona Lisa.",
+  "speech_end": 13.328,
+  "cues": [
+   {
+    "id": "c_nome",
+    "part": 0,
+    "text": "O ladrão se chamava *Vincenzo Peruggia*.",
+    "start": 0.0,
+    "end": 2.554
+   },
+   {
+    "id": "c_louvre",
+    "part": 0,
+    "text": "Ele era um italiano que já tinha trabalhado no *Louvre*,",
+    "start": 3.065,
+    "end": 5.851
+   },
+   {
+    "id": "c_louvre",
+    "part": 1,
+    "text": "o museu onde o quadro ficava em *Paris*.",
+    "start": 6.177,
+    "end": 8.533
+   },
+   {
+    "id": "c_vidro",
+    "part": 0,
+    "text": "Ele tinha até ajudado a montar a *caixa de vidro*",
+    "start": 9.044,
+    "end": 11.645
+   },
+   {
+    "id": "c_vidro",
+    "part": 1,
+    "text": "que protegia a Mona Lisa.",
+    "start": 11.68,
+    "end": 13.328
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "Numa segunda-feira, com o museu fechado pro público, ele entrou pela porta dos funcionários vestindo o mesmo jaleco branco que todo funcionário usava. Ninguém estranhou. Ele tirou o quadro da moldura, escondeu debaixo da roupa e saiu pela mesma porta.",
+  "speech_end": 16.393,
+  "cues": [
+   {
+    "id": "c_segunda",
+    "part": 0,
+    "text": "Numa *segunda-feira*,",
+    "start": 0.0,
+    "end": 1.126
+   },
+   {
+    "id": "c_segunda",
+    "part": 1,
+    "text": "com o museu *fechado pro público*,",
+    "start": 1.37,
+    "end": 3.135
+   },
+   {
+    "id": "c_porta",
+    "part": 0,
+    "text": "ele entrou pela *porta dos funcionários*",
+    "start": 3.344,
+    "end": 5.213
+   },
+   {
+    "id": "c_jaleco",
+    "part": 0,
+    "text": "vestindo o mesmo *jaleco branco*",
+    "start": 5.283,
+    "end": 7.047
+   },
+   {
+    "id": "c_jaleco",
+    "part": 1,
+    "text": "que todo funcionário usava.",
+    "start": 7.094,
+    "end": 8.661
+   },
+   {
+    "id": "c_estranhou",
+    "part": 0,
+    "text": "*Ninguém estranhou.*",
+    "start": 9.358,
+    "end": 10.484
+   },
+   {
+    "id": "c_moldura",
+    "part": 0,
+    "text": "Ele tirou o quadro da *moldura*,",
+    "start": 10.995,
+    "end": 12.69
+   },
+   {
+    "id": "c_moldura",
+    "part": 1,
+    "text": "escondeu *debaixo da roupa*",
+    "start": 12.864,
+    "end": 14.443
+   },
+   {
+    "id": "c_moldura",
+    "part": 2,
+    "text": "e saiu pela mesma porta.",
+    "start": 14.594,
+    "end": 16.393
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "E o mais absurdo: quando viram a parede vazia, ninguém achou que era roubo. Só no dia seguinte o museu percebeu que a Mona Lisa tinha sumido.",
+  "speech_end": 9.102,
+  "cues": [
+   {
+    "id": "c_absurdo",
+    "part": 0,
+    "text": "E o mais absurdo:",
+    "start": 0.0,
+    "end": 1.115
+   },
+   {
+    "id": "c_vazia",
+    "part": 0,
+    "text": "quando viram a *parede vazia*,",
+    "start": 1.498,
+    "end": 3.123
+   },
+   {
+    "id": "c_vazia",
+    "part": 1,
+    "text": "*ninguém achou que era roubo*.",
+    "start": 3.367,
+    "end": 4.807
+   },
+   {
+    "id": "c_seguinte",
+    "part": 0,
+    "text": "Só no *dia seguinte* o museu percebeu",
+    "start": 5.317,
+    "end": 7.338
+   },
+   {
+    "id": "c_seguinte",
+    "part": 1,
+    "text": "que a Mona Lisa *tinha sumido*.",
+    "start": 7.396,
+    "end": 9.102
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "Por dois anos, o quadro ficou escondido no apartamento do Peruggia, em Paris. Em mil novecentos e treze, ele levou a Mona Lisa pra Itália e tentou vender pra um comerciante de arte em Florença. O comerciante confirmou que era o quadro verdadeiro e chamou a polícia.",
+  "speech_end": 16.858,
+  "cues": [
+   {
+    "id": "c_dois",
+    "part": 0,
+    "text": "Por *dois anos*, o quadro ficou escondido",
+    "start": 0.0,
+    "end": 2.566
+   },
+   {
+    "id": "c_dois",
+    "part": 1,
+    "text": "no *apartamento do Peruggia*, em Paris.",
+    "start": 2.612,
+    "end": 4.853
+   },
+   {
+    "id": "c_1913",
+    "part": 0,
+    "text": "Em *1913*, ele levou a Mona Lisa pra *Itália*",
+    "start": 5.294,
+    "end": 9.091
+   },
+   {
+    "id": "c_florenca",
+    "part": 0,
+    "text": "e tentou vender pra um *comerciante de arte*",
+    "start": 9.265,
+    "end": 11.343
+   },
+   {
+    "id": "c_florenca",
+    "part": 1,
+    "text": "em *Florença*.",
+    "start": 11.366,
+    "end": 12.086
+   },
+   {
+    "id": "c_policia",
+    "part": 0,
+    "text": "O comerciante confirmou que era o *quadro verdadeiro*",
+    "start": 12.899,
+    "end": 15.395
+   },
+   {
+    "id": "c_policia",
+    "part": 1,
+    "text": "e *chamou a polícia*.",
+    "start": 15.511,
+    "end": 16.858
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "E aqui tá a ironia: antes do roubo, a Mona Lisa nem era o quadro mais famoso do museu. Foi o sumiço, com os jornais falando dela por dois anos, que transformou ela no quadro mais famoso do mundo.",
+  "speech_end": 12.678,
+  "cues": [
+   {
+    "id": "c_ironia",
+    "part": 0,
+    "text": "E aqui tá a *ironia*:",
+    "start": 0.0,
+    "end": 1.324
+   },
+   {
+    "id": "c_nem",
+    "part": 0,
+    "text": "antes do roubo, a Mona Lisa",
+    "start": 1.707,
+    "end": 3.541
+   },
+   {
+    "id": "c_nem",
+    "part": 1,
+    "text": "*nem era o quadro mais famoso* do museu.",
+    "start": 3.599,
+    "end": 5.817
+   },
+   {
+    "id": "c_sumico",
+    "part": 0,
+    "text": "Foi o *sumiço*, com os jornais falando dela",
+    "start": 6.142,
+    "end": 8.638
+   },
+   {
+    "id": "c_sumico",
+    "part": 1,
+    "text": "por *dois anos*,",
+    "start": 8.684,
+    "end": 9.613
+   },
+   {
+    "id": "c_famoso",
+    "part": 0,
+    "text": "que transformou ela",
+    "start": 9.787,
+    "end": 10.704
+   },
+   {
+    "id": "c_famoso",
+    "part": 1,
+    "text": "no *quadro mais famoso do mundo*.",
+    "start": 10.751,
+    "end": 12.678
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "text": "Ou seja: o ladrão quase deu fama de graça pra Mona Lisa. Comenta o que você quer que eu explique no próximo.",
+  "speech_end": 7.105,
+  "cues": [
+   {
+    "id": "c_ouseja",
+    "part": 0,
+    "text": "Ou seja: o ladrão quase deu",
+    "start": 0.0,
+    "end": 1.892
+   },
+   {
+    "id": "c_ouseja",
+    "part": 1,
+    "text": "*fama de graça* pra Mona Lisa.",
+    "start": 1.962,
+    "end": 3.483
+   },
+   {
+    "id": "c_comenta",
+    "part": 0,
+    "text": "*Comenta* o que você quer",
+    "start": 4.435,
+    "end": 5.596
+   },
+   {
+    "id": "c_comenta",
+    "part": 1,
+    "text": "que eu explique no *próximo*.",
+    "start": 5.666,
+    "end": 7.105
+   }
+  ]
+ }
+]

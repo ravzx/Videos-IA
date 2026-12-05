@@ -24,6 +24,7 @@ O público é brasileiro comum, que nunca pensou no assunto. Ao escrever ou adap
 - Narração: ElevenLabs, voz **Liam** (`TX3LPaxmHKxFdv7VOQHJ`), `eleven_multilingual_v2`, speed 1.1.
   A chave já está no ambiente (proxy injeta `xi-api-key`). Plano gratuito: só vozes padrão via API.
 - Escrever números e siglas por extenso no texto falado (ex.: "ésse pê í", "trezentos e dezenove vírgula sete milhões").
-- Ajustar o tempo das cenas à fala real (não acelerar a voz); total entre 1:45 e 2:00.
+- Ajustar o tempo das cenas à fala real (não acelerar a voz); total na faixa pedida no roteiro.
+- **Ritmo enxuto (Instagram/TikTok):** sem espera. Cortar o silêncio do fim de cada frase, emendar a próxima com pausa curta (~0,1 s) e terminar a cena logo depois da fala; a animação é comprimida pra caber (ver `monalisa/tools/build_vo.js`). Nunca esticar cena pra bater a minutagem do roteiro.
 - Efeitos sonoros (ElevenLabs sound-generation) presos aos momentos visuais, abaixando quando a voz fala; áudio final em -14 LUFS.
 - Conferir a fala transcrevendo o áudio de volta (speech-to-text) e checar os níveis dos efeitos.
