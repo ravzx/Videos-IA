@@ -1,0 +1,74 @@
+{
+ "pop": [
+  "bright playful bubble pop, short cartoon UI pop, clean",
+  0.5
+ ],
+ "ding": [
+  "soft positive app notification blip, single clean digital ding, modern UI",
+  0.6
+ ],
+ "whoosh": [
+  "fast clean airy swoosh transition, motion graphics whoosh, short",
+  0.8
+ ],
+ "whoosh_big": [
+  "long smooth cinematic camera zoom whoosh, airy rising swoosh, motion graphics transition",
+  2.0
+ ],
+ "sparkle": [
+  "soft magical sparkle shimmer trail, light chimes, short",
+  1.2
+ ],
+ "check": [
+  "satisfying confirmation checkmark UI sound, short positive blip",
+  0.5
+ ],
+ "counter": [
+  "fast digital counter number ticking rolling up, slot counter ticks",
+  1.6
+ ],
+ "tap": [
+  "single crisp smartphone touchscreen tap, UI button press click, clean, dry, no background",
+  0.5
+ ],
+ "stamp": [
+  "loud punchy rubber stamp hitting paper on a wooden desk, strong impact thud, close mic, cinematic hit",
+  0.9
+ ],
+ "error": [
+  "short negative UI error buzz, denied, game wrong answer",
+  0.5
+ ],
+ "success": [
+  "bright success chime, approved, positive uplifting UI jingle, very short",
+  1.0
+ ],
+ "paper": [
+  "large sheet of paper sliding onto a table with a soft rustle",
+  0.8
+ ],
+ "poof": [
+  "quick magical costume change poof, cartoon puff of smoke",
+  0.7
+ ],
+ "crack": [
+  "ceramic seal cracking and breaking in half",
+  0.8
+ ],
+ "rise": [
+  "rising tension whoosh, ascending tone",
+  1.5
+ ],
+ "cluck": [
+  "friendly chicken clucking, short",
+  1.2
+ ],
+ "eggcrack": [
+  "egg shell cracking open, crisp crack",
+  0.7
+ ],
+ "sizzle": [
+  "eggs frying in a hot pan, sizzle",
+  2.0
+ ]
+}

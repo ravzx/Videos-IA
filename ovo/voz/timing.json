@@ -1,0 +1,303 @@
+[
+ {
+  "id": "s1",
+  "text": "Por que tem ovo branco e ovo vermelho?",
+  "speech_end": 2.043,
+  "cues": [
+   {
+    "id": "c_porque",
+    "part": 0,
+    "text": "Por que tem *ovo branco*",
+    "start": 0.0,
+    "end": 1.045
+   },
+   {
+    "id": "c_porque",
+    "part": 1,
+    "text": "e *ovo vermelho*?",
+    "start": 1.068,
+    "end": 2.043
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Muita gente acha que o vermelho é mais saudável, ou que é ovo caipira. Mas não é nada disso. Quem decide a cor do ovo é a raça da galinha.",
+  "speech_end": 9.334,
+  "cues": [
+   {
+    "id": "c_acha",
+    "part": 0,
+    "text": "Muita gente acha que o vermelho",
+    "start": 0.0,
+    "end": 1.382
+   },
+   {
+    "id": "c_acha",
+    "part": 1,
+    "text": "é *mais saudável*,",
+    "start": 1.428,
+    "end": 2.426
+   },
+   {
+    "id": "c_caipira",
+    "part": 0,
+    "text": "ou que é *ovo caipira*.",
+    "start": 2.577,
+    "end": 3.936
+   },
+   {
+    "id": "c_nada",
+    "part": 0,
+    "text": "Mas não é nada disso.",
+    "start": 4.447,
+    "end": 5.77
+   },
+   {
+    "id": "c_raca",
+    "part": 0,
+    "text": "Quem decide a cor do ovo",
+    "start": 6.281,
+    "end": 7.767
+   },
+   {
+    "id": "c_raca",
+    "part": 1,
+    "text": "é a *raça da galinha*.",
+    "start": 7.941,
+    "end": 9.334
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "Dentro da galinha, o ovo leva mais ou menos um dia pra ficar pronto. Primeiro vem a gema, depois a clara, e por último a casca. E todo ovo começa com a casca branca.",
+  "speech_end": 10.728,
+  "cues": [
+   {
+    "id": "c_dentro",
+    "part": 0,
+    "text": "Dentro da galinha, o ovo leva",
+    "start": 0.0,
+    "end": 1.741
+   },
+   {
+    "id": "c_dentro",
+    "part": 1,
+    "text": "*mais ou menos um dia* pra ficar pronto.",
+    "start": 1.788,
+    "end": 3.773
+   },
+   {
+    "id": "c_gema",
+    "part": 0,
+    "text": "Primeiro vem a *gema*,",
+    "start": 4.098,
+    "end": 5.399
+   },
+   {
+    "id": "c_gema",
+    "part": 1,
+    "text": "depois a *clara*, e por último a *casca*.",
+    "start": 5.573,
+    "end": 8.162
+   },
+   {
+    "id": "c_branca",
+    "part": 0,
+    "text": "E todo ovo começa",
+    "start": 8.44,
+    "end": 9.613
+   },
+   {
+    "id": "c_branca",
+    "part": 1,
+    "text": "com a *casca branca*.",
+    "start": 9.648,
+    "end": 10.728
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "No final, nas galinhas de raças que botam ovo vermelho, o corpo passa uma camada de pigmento por cima da casca, como se fosse uma tinta. Nas raças que botam ovo branco, isso não acontece, e a casca continua branca.",
+  "speech_end": 14.071,
+  "cues": [
+   {
+    "id": "c_final",
+    "part": 0,
+    "text": "No final, nas galinhas de raças",
+    "start": 0.0,
+    "end": 1.95
+   },
+   {
+    "id": "c_final",
+    "part": 1,
+    "text": "que botam *ovo vermelho*,",
+    "start": 1.997,
+    "end": 3.413
+   },
+   {
+    "id": "c_pigmento",
+    "part": 0,
+    "text": "o corpo passa uma *camada de pigmento*",
+    "start": 3.587,
+    "end": 5.677
+   },
+   {
+    "id": "c_pigmento",
+    "part": 1,
+    "text": "por cima da casca, como se fosse uma *tinta*.",
+    "start": 5.735,
+    "end": 8.406
+   },
+   {
+    "id": "c_branco",
+    "part": 0,
+    "text": "Nas raças que botam *ovo branco*, isso não acontece,",
+    "start": 8.916,
+    "end": 12.121
+   },
+   {
+    "id": "c_branco",
+    "part": 1,
+    "text": "e a casca *continua branca*.",
+    "start": 12.365,
+    "end": 14.071
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "E a prova de que é só tinta: se você quebrar os dois, por dentro eles são iguais. A clara, a gema e os nutrientes são praticamente os mesmos.",
+  "speech_end": 9.613,
+  "cues": [
+   {
+    "id": "c_prova",
+    "part": 0,
+    "text": "E a prova de que é *só tinta*:",
+    "start": 0.0,
+    "end": 1.695
+   },
+   {
+    "id": "c_quebrar",
+    "part": 0,
+    "text": "se você quebrar os dois,",
+    "start": 2.02,
+    "end": 3.181
+   },
+   {
+    "id": "c_quebrar",
+    "part": 1,
+    "text": "por dentro eles são *iguais*.",
+    "start": 3.216,
+    "end": 4.853
+   },
+   {
+    "id": "c_nutri",
+    "part": 0,
+    "text": "A clara, a gema e os nutrientes",
+    "start": 5.294,
+    "end": 7.558
+   },
+   {
+    "id": "c_nutri",
+    "part": 1,
+    "text": "são *praticamente os mesmos*.",
+    "start": 7.767,
+    "end": 9.613
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "Então por que o ovo vermelho é mais caro? Porque as galinhas que botam ovo vermelho são maiores e comem mais ração que as galinhas que botam ovo branco. Você paga pela comida da galinha, não pela cor do ovo.",
+  "speech_end": 12.121,
+  "cues": [
+   {
+    "id": "c_caro",
+    "part": 0,
+    "text": "Então por que o ovo vermelho",
+    "start": 0.0,
+    "end": 1.219
+   },
+   {
+    "id": "c_caro",
+    "part": 1,
+    "text": "é *mais caro*?",
+    "start": 1.265,
+    "end": 1.985
+   },
+   {
+    "id": "c_maiores",
+    "part": 0,
+    "text": "Porque as galinhas que botam ovo vermelho",
+    "start": 2.264,
+    "end": 4.272
+   },
+   {
+    "id": "c_maiores",
+    "part": 1,
+    "text": "são *maiores* e *comem mais ração*",
+    "start": 4.447,
+    "end": 6.525
+   },
+   {
+    "id": "c_que",
+    "part": 0,
+    "text": "que as galinhas que botam ovo branco.",
+    "start": 6.676,
+    "end": 8.533
+   },
+   {
+    "id": "c_paga",
+    "part": 0,
+    "text": "Você paga pela *comida da galinha*,",
+    "start": 8.916,
+    "end": 10.646
+   },
+   {
+    "id": "c_paga",
+    "part": 1,
+    "text": "não pela *cor do ovo*.",
+    "start": 10.739,
+    "end": 12.121
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "Ou seja: o ovo vermelho é só um ovo branco pintado. Me segue aqui se quiser ver mais histórias como essa.",
+  "speech_end": 7.616,
+  "cues": [
+   {
+    "id": "c_ouseja",
+    "part": 0,
+    "text": "Ou seja: o ovo vermelho",
+    "start": 0.0,
+    "end": 2.078
+   },
+   {
+    "id": "c_ouseja",
+    "part": 1,
+    "text": "é só um *ovo branco pintado*.",
+    "start": 2.113,
+    "end": 3.982
+   },
+   {
+    "id": "c_comenta",
+    "part": 0,
+    "text": "Me *segue aqui*",
+    "start": 4.679,
+    "end": 5.352
+   },
+   {
+    "id": "c_comenta",
+    "part": 1,
+    "text": "se quiser ver *mais histórias como essa*.",
+    "start": 5.41,
+    "end": 7.616
+   }
+  ]
+ }
+]
