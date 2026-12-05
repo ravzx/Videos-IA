@@ -1,0 +1,122 @@
+{
+ "pop": [
+  "bright playful bubble pop, short cartoon UI pop, clean",
+  0.5
+ ],
+ "ding": [
+  "soft positive app notification blip, single clean digital ding, modern UI",
+  0.6
+ ],
+ "whoosh": [
+  "fast clean airy swoosh transition, motion graphics whoosh, short",
+  0.8
+ ],
+ "whoosh_big": [
+  "long smooth cinematic camera zoom whoosh, airy rising swoosh, motion graphics transition",
+  2.0
+ ],
+ "sparkle": [
+  "soft magical sparkle shimmer trail, light chimes, short",
+  1.2
+ ],
+ "check": [
+  "satisfying confirmation checkmark UI sound, short positive blip",
+  0.5
+ ],
+ "counter": [
+  "fast digital counter number ticking rolling up, slot counter ticks",
+  1.6
+ ],
+ "typing": [
+  "chat typing indicator bubble sound, soft playful blips",
+  1.0
+ ],
+ "success": [
+  "bright success chime, approved, positive uplifting UI jingle, very short",
+  1.0
+ ],
+ "clunk": [
+  "wooden toy block dropping into a wooden box, clear close-up knock, single hit",
+  0.5
+ ],
+ "tap": [
+  "single crisp smartphone touchscreen tap, UI button press click, clean, dry, no background",
+  0.5
+ ],
+ "warning": [
+  "two short soft amber warning beeps, gentle alert, UI, not harsh",
+  1.0
+ ],
+ "stamp": [
+  "loud punchy rubber stamp hitting paper on a wooden desk, strong impact thud, close mic, cinematic hit",
+  0.9
+ ],
+ "paper": [
+  "large sheet of paper sliding onto a table with a soft rustle",
+  0.8
+ ],
+ "error": [
+  "short negative UI error buzz, denied, game wrong answer",
+  0.5
+ ],
+ "steps": [
+  "footsteps on a marble museum floor, calm walking, echo",
+  2.5
+ ],
+ "cash": [
+  "stack of paper money banknotes flipping and rustling",
+  1.2
+ ],
+ "applause": [
+  "audience applause and cheering in a small auditorium",
+  2.5
+ ],
+ "crash": [
+  "descending whoosh falling down, failure, stock market crash sound effect",
+  1.5
+ ],
+ "rise": [
+  "rising tension whoosh, ascending tone",
+  1.5
+ ],
+ "crowd": [
+  "museum crowd murmur, people talking quietly, indoor",
+  3.0
+ ],
+ "glass": [
+  "installing a large glass pane, glass clink and soft knock",
+  1.0
+ ],
+ "poof": [
+  "quick magical costume change poof, cartoon puff of smoke",
+  0.7
+ ],
+ "airport": [
+  "busy airport terminal ambience, footsteps and distant announcements chime",
+  3.0
+ ],
+ "clap": [
+  "film clapperboard snap, single sharp clack",
+  0.6
+ ],
+ "plane": [
+  "jet airplane passing by, short whoosh flyover",
+  1.5
+ ],
+ "cell": [
+  "prison cell door slamming shut, heavy metal clang",
+  1.0
+ ],
+ "crack": [
+  "ceramic seal cracking and breaking in half",
+  0.8
+ ],
+ "pageflip": [
+  "book opening, pages flipping",
+  0.8
+ ],
+ "drop": [
+  "hat falling and landing softly on the floor, light thud",
+  0.7
+ ]
+}
