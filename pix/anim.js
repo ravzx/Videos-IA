@@ -1142,6 +1142,7 @@ function sceneTitle(t) {
 
 /* ---------------- legendas ---------------- */
 function richTokens(text) {
+  text = text.replace(/ \| /g, ' ');
   // -> lista de palavras; cada palavra = [{s, hl}]
   const parts = text.split('*');
   const words = []; let cur = [];

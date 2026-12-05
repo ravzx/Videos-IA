@@ -1,309 +1,512 @@
 [
  {
   "id": "s1",
-  "text": "Você mandou cinquenta reais pro seu amigo. Parece que o dinheiro voou do seu celular pro dele. Não voou. Ele passou pelo Banco Central, em uns três segundos. Olha o caminho.",
-  "speech_end": 9.845,
+  "text": "Você mandou cinquenta reais de Pix pro seu amigo. Parece que o dinheiro voou do seu celular pro dele. Não voou. Ele passou pelo Banco Central, em uns três segundos. Olha o caminho.",
+  "speech_end": 9.242,
   "cues": [
    {
     "id": "c_mandou",
+    "part": 0,
+    "text": "Você mandou *50 reais* de Pix pro seu amigo.",
     "start": 0.0,
-    "end": 1.881
+    "end": 2.09
    },
    {
     "id": "c_voou",
-    "start": 2.229,
-    "end": 4.493
+    "part": 0,
+    "text": "Parece que o dinheiro *voou* do seu celular pro dele.",
+    "start": 2.322,
+    "end": 4.226
    },
    {
     "id": "c_naovoou",
-    "start": 4.957,
-    "end": 5.538
+    "part": 0,
+    "text": "Não voou.",
+    "start": 4.725,
+    "end": 5.283
    },
    {
     "id": "c_bc",
-    "start": 5.944,
-    "end": 8.638
+    "part": 0,
+    "text": "Ele passou pelo *Banco Central*,",
+    "start": 5.608,
+    "end": 6.687
+   },
+   {
+    "id": "c_bc",
+    "part": 1,
+    "text": "em uns *três segundos*.",
+    "start": 6.815,
+    "end": 7.872
    },
    {
     "id": "c_olha",
-    "start": 8.986,
-    "end": 9.845
+    "part": 0,
+    "text": "Olha o caminho.",
+    "start": 8.452,
+    "end": 9.242
    }
   ]
  },
  {
   "id": "s2",
-  "text": "Você digitou o celular dele. Só que seu banco não sabe de quem é esse número. Então pergunta pro Dícti, um cadastro do Banco Central que liga cada chave Pix a uma conta. Na hora volta: nome, banco, conta. É por isso que o nome do seu amigo aparece antes de você confirmar.",
-  "speech_end": 17.508,
+  "text": "Você digitou o número de celular do seu amigo. Só que o seu banco não sabe de quem é esse número. Então o seu banco pergunta pro Dícti, um cadastro do Banco Central que liga cada chave Pix à conta do dono dela. Na hora, volta pro seu banco uma ficha com nome, banco e conta de quem vai receber. Por isso o nome do seu amigo aparece na tela antes de você confirmar.",
+  "speech_end": 17.461,
   "cues": [
    {
     "id": "c_digitou",
+    "part": 0,
+    "text": "Você digitou o número de *celular* do seu amigo.",
     "start": 0.0,
-    "end": 1.672
+    "end": 1.927
    },
    {
     "id": "c_naosabe",
-    "start": 2.078,
-    "end": 4.551
+    "part": 0,
+    "text": "Só que o seu banco não sabe",
+    "start": 2.136,
+    "end": 3.193
+   },
+   {
+    "id": "c_naosabe",
+    "part": 1,
+    "text": "de quem é esse número.",
+    "start": 3.216,
+    "end": 4.156
    },
    {
     "id": "c_dict",
-    "start": 4.807,
-    "end": 6.211
+    "part": 0,
+    "text": "Então o seu banco pergunta pro *DICT*,",
+    "start": 4.365,
+    "end": 6.13
    },
    {
     "id": "c_cadastro",
-    "start": 6.316,
-    "end": 10.217
+    "part": 0,
+    "text": "um cadastro do Banco Central",
+    "start": 6.258,
+    "end": 7.372
+   },
+   {
+    "id": "c_cadastro",
+    "part": 1,
+    "text": "que liga cada *chave Pix* à conta do dono dela.",
+    "start": 7.407,
+    "end": 9.671
    },
    {
     "id": "c_volta",
-    "start": 10.565,
-    "end": 13.433
+    "part": 0,
+    "text": "Na hora, volta pro seu banco uma ficha",
+    "start": 9.938,
+    "end": 11.772
+   },
+   {
+    "id": "c_volta",
+    "part": 1,
+    "text": "com *nome, banco e conta* de quem vai receber.",
+    "start": 11.796,
+    "end": 13.897
    },
    {
     "id": "c_nome",
-    "start": 13.978,
-    "end": 17.508
+    "part": 0,
+    "text": "Por isso o *nome do seu amigo* aparece na tela",
+    "start": 14.396,
+    "end": 16.219
+   },
+   {
+    "id": "c_nome",
+    "part": 1,
+    "text": "antes de você confirmar.",
+    "start": 16.3,
+    "end": 17.461
    }
   ]
  },
  {
   "id": "s3",
-  "text": "Você coloca a senha, e agora seu banco desconfia de você. Tem saldo? Tá no limite? Isso parece golpe? Se algo não bater, ele segura o Pix pra analisar.",
-  "speech_end": 9.381,
+  "text": "Você coloca a sua senha, e agora é o seu banco que desconfia de você. Você tem saldo? Esse valor cabe no seu limite? Esse Pix tem cara de golpe? Se algo não bater, o seu banco segura o Pix pra analisar antes de mandar.",
+  "speech_end": 11.981,
   "cues": [
    {
     "id": "c_senha",
+    "part": 0,
+    "text": "Você coloca a sua senha,",
     "start": 0.0,
-    "end": 1.115
+    "end": 1.289
    },
    {
     "id": "c_desconfia",
-    "start": 1.277,
-    "end": 3.077
+    "part": 0,
+    "text": "e agora é o seu banco que *desconfia de você*.",
+    "start": 1.428,
+    "end": 3.541
    },
    {
     "id": "c_saldo",
-    "start": 3.367,
-    "end": 5.004
+    "part": 0,
+    "text": "Você tem *saldo*?",
+    "start": 4.04,
+    "end": 4.83
+   },
+   {
+    "id": "c_saldo",
+    "part": 1,
+    "text": "Esse valor cabe no seu *limite*?",
+    "start": 5.097,
+    "end": 6.444
    },
    {
     "id": "c_golpe",
-    "start": 5.143,
-    "end": 6.2
+    "part": 0,
+    "text": "Esse Pix tem cara de *golpe*?",
+    "start": 6.711,
+    "end": 8.081
    },
    {
     "id": "c_segura",
-    "start": 6.606,
-    "end": 9.381
+    "part": 0,
+    "text": "Se algo não bater, o seu banco *segura o Pix*",
+    "start": 8.452,
+    "end": 10.484
+   },
+   {
+    "id": "c_segura",
+    "part": 1,
+    "text": "pra analisar antes de mandar.",
+    "start": 10.507,
+    "end": 11.981
    }
   ]
  },
  {
   "id": "s4",
-  "text": "Liberado, o pedido sai. Mas não pela internet que você usa. Vai por uma rede fechada do sistema financeiro, assinado com certificado digital, até o ésse pê í, o sistema do Banco Central que processa os Pix entre bancos.",
-  "speech_end": 14.489,
+  "text": "Tudo certo? O seu banco manda o pedido. Mas não pela internet que você usa. Vai por uma rede fechada, só dos bancos e do Banco Central, assinado com certificado digital, que prova que veio do seu banco, até o ésse pê í, o sistema do Banco Central que processa os Pix entre bancos diferentes.",
+  "speech_end": 16.208,
   "cues": [
    {
     "id": "c_liberado",
+    "part": 0,
+    "text": "Tudo certo? O seu banco manda o pedido.",
     "start": 0.0,
-    "end": 1.823
+    "end": 2.067
    },
    {
     "id": "c_internet",
-    "start": 2.461,
-    "end": 4.354
+    "part": 0,
+    "text": "Mas não pela internet que você usa.",
+    "start": 2.438,
+    "end": 4.098
    },
    {
     "id": "c_rede",
-    "start": 4.899,
-    "end": 7.303
+    "part": 0,
+    "text": "Vai por uma *rede fechada*,",
+    "start": 4.679,
+    "end": 5.782
+   },
+   {
+    "id": "c_rede",
+    "part": 1,
+    "text": "só dos bancos e do Banco Central,",
+    "start": 5.956,
+    "end": 7.825
    },
    {
     "id": "c_cert",
-    "start": 7.651,
-    "end": 9.578
+    "part": 0,
+    "text": "assinado com *certificado digital*,",
+    "start": 7.999,
+    "end": 9.625
+   },
+   {
+    "id": "c_cert",
+    "part": 1,
+    "text": "que prova que veio do seu banco,",
+    "start": 9.857,
+    "end": 11.18
    },
    {
     "id": "c_spi",
-    "start": 9.799,
-    "end": 12.365
+    "part": 0,
+    "text": "até o *SPI*, o sistema do Banco Central",
+    "start": 11.308,
+    "end": 13.688
    },
    {
     "id": "c_processa",
-    "start": 12.411,
-    "end": 14.489
+    "part": 0,
+    "text": "que processa os Pix entre bancos diferentes.",
+    "start": 13.746,
+    "end": 16.208
    }
   ]
  },
  {
   "id": "s5",
-  "text": "E aqui tá o segredo. Os bancos têm conta dentro do Banco Central. O ésse pê í olha a conta do seu banco: tem dinheiro? Lá não pode ficar negativo nem um centavo. Ele separa os cinquenta reais e avisa o banco do seu amigo, que responde: essa conta existe. Aí o ésse pê í tira cinquenta da conta do seu banco e põe na conta do banco dele. É definitivo.",
-  "speech_end": 23.22,
+  "text": "E aqui tá o segredo. Cada banco tem uma conta dentro do Banco Central. O ésse pê í olha a conta do seu banco: tem dinheiro pra esse Pix? Essa conta não pode ficar negativa nem um centavo. Então o ésse pê í separa os cinquenta reais e avisa o banco do seu amigo, que responde: essa conta existe. Aí o ésse pê í tira os cinquenta reais da conta do seu banco e põe na conta do banco do seu amigo. É definitivo.",
+  "speech_end": 22.152,
   "cues": [
    {
     "id": "c_segredo",
+    "part": 0,
+    "text": "E aqui tá o *segredo*.",
     "start": 0.0,
-    "end": 1.184
+    "end": 0.975
    },
    {
     "id": "c_contas",
-    "start": 1.533,
-    "end": 3.936
+    "part": 0,
+    "text": "Cada banco tem uma *conta dentro do Banco Central*.",
+    "start": 1.347,
+    "end": 3.68
    },
    {
     "id": "c_olhaconta",
-    "start": 4.342,
-    "end": 8.069
+    "part": 0,
+    "text": "O SPI olha a conta do seu banco:",
+    "start": 4.052,
+    "end": 6.362
+   },
+   {
+    "id": "c_olhaconta",
+    "part": 1,
+    "text": "tem dinheiro pra esse Pix?",
+    "start": 6.629,
+    "end": 7.872
    },
    {
     "id": "c_negativo",
-    "start": 8.475,
-    "end": 10.995
+    "part": 0,
+    "text": "Essa conta não pode ficar *negativa*",
+    "start": 8.371,
+    "end": 9.903
+   },
+   {
+    "id": "c_negativo",
+    "part": 1,
+    "text": "nem um centavo.",
+    "start": 10.031,
+    "end": 10.797
    },
    {
     "id": "c_separa",
-    "start": 11.285,
-    "end": 12.957
+    "part": 0,
+    "text": "Então o SPI *separa os 50 reais*",
+    "start": 11.064,
+    "end": 13.618
    },
    {
     "id": "c_avisa",
-    "start": 13.177,
-    "end": 15.453
+    "part": 0,
+    "text": "e avisa o banco do seu amigo, que responde:",
+    "start": 13.711,
+    "end": 15.464
    },
    {
     "id": "c_existe",
-    "start": 15.743,
-    "end": 16.857
+    "part": 0,
+    "text": "*essa conta existe*.",
+    "start": 15.789,
+    "end": 16.544
    },
    {
     "id": "c_tira",
-    "start": 17.264,
-    "end": 20.445
+    "part": 0,
+    "text": "Aí o SPI *tira os 50 reais* da conta do seu banco",
+    "start": 16.974,
+    "end": 19.272
    },
    {
     "id": "c_poe",
-    "start": 20.549,
-    "end": 21.977
+    "part": 0,
+    "text": "e *põe* na conta do banco do seu amigo.",
+    "start": 19.446,
+    "end": 20.874
    },
    {
     "id": "c_definitivo",
-    "start": 22.326,
-    "end": 23.22
+    "part": 0,
+    "text": "É *definitivo*.",
+    "start": 21.246,
+    "end": 22.152
    }
   ]
  },
  {
   "id": "s6",
-  "text": "O banco do seu amigo credita na conta dele e dispara a notificação. E tem prazo: se passar de quarenta segundos, o próprio sistema cancela o Pix.",
-  "speech_end": 9.334,
+  "text": "O banco do seu amigo coloca os cinquenta reais na conta dele e manda a notificação pro celular dele. E tem prazo: se tudo isso passar de quarenta segundos, o próprio sistema cancela o Pix.",
+  "speech_end": 9.567,
   "cues": [
    {
     "id": "c_credita",
+    "part": 0,
+    "text": "O banco do seu amigo *coloca os 50 reais*",
     "start": 0.0,
-    "end": 2.218
+    "end": 1.962
+   },
+   {
+    "id": "c_credita",
+    "part": 1,
+    "text": "na conta dele",
+    "start": 1.997,
+    "end": 2.601
    },
    {
     "id": "c_notif",
-    "start": 2.276,
-    "end": 3.785
+    "part": 0,
+    "text": "e manda a *notificação* pro celular dele.",
+    "start": 2.775,
+    "end": 4.598
    },
    {
     "id": "c_prazo",
-    "start": 4.528,
-    "end": 5.341
+    "part": 0,
+    "text": "E tem *prazo*:",
+    "start": 4.865,
+    "end": 5.503
    },
    {
     "id": "c_40",
-    "start": 5.526,
-    "end": 7.152
+    "part": 0,
+    "text": "se tudo isso passar de *40 segundos*,",
+    "start": 5.712,
+    "end": 7.465
    },
    {
     "id": "c_cancela",
-    "start": 7.338,
-    "end": 9.334
+    "part": 0,
+    "text": "o próprio sistema *cancela* o Pix.",
+    "start": 7.605,
+    "end": 9.567
    }
   ]
  },
  {
   "id": "s7",
-  "text": "Agora multiplica isso. No dia seis de novembro de dois mil e vinte e seis foram trezentos e dezenove vírgula sete milhões de Pix num dia só, mais de cento e oitenta bilhões de reais. E o sistema não fecha: madrugada, domingo, Natal.",
-  "speech_end": 15.929,
+  "text": "Agora multiplica isso. No dia seis de novembro de dois mil e vinte e seis foram feitos trezentos e dezenove vírgula sete milhões de Pix num dia só, somando mais de cento e oitenta bilhões de reais. E esse sistema nunca fecha: funciona de madrugada, no domingo e até no Natal.",
+  "speech_end": 17.322,
   "cues": [
    {
     "id": "c_multiplica",
+    "part": 0,
+    "text": "Agora *multiplica* isso.",
     "start": 0.0,
-    "end": 1.335
+    "end": 1.115
    },
    {
     "id": "c_dia",
-    "start": 1.683,
-    "end": 4.412
+    "part": 0,
+    "text": "No dia *6 de novembro de 2026*",
+    "start": 1.486,
+    "end": 4.156
    },
    {
     "id": "c_milhoes",
-    "start": 4.702,
-    "end": 9.172
+    "part": 0,
+    "text": "foram feitos *319,7 milhões de Pix*",
+    "start": 4.423,
+    "end": 8.301
+   },
+   {
+    "id": "c_milhoes",
+    "part": 1,
+    "text": "num dia só,",
+    "start": 8.568,
+    "end": 9.497
    },
    {
     "id": "c_bilhoes",
-    "start": 9.462,
-    "end": 11.761
+    "part": 0,
+    "text": "somando mais de *180 bilhões de reais*.",
+    "start": 9.764,
+    "end": 12.283
    },
    {
     "id": "c_naofecha",
-    "start": 12.051,
-    "end": 13.212
+    "part": 0,
+    "text": "E esse sistema *nunca fecha*:",
+    "start": 12.655,
+    "end": 14.211
    },
    {
     "id": "c_madrugada",
-    "start": 13.618,
-    "end": 15.929
+    "part": 0,
+    "text": "funciona de *madrugada*, no *domingo*",
+    "start": 14.443,
+    "end": 16.219
+   },
+   {
+    "id": "c_madrugada",
+    "part": 1,
+    "text": "e até no *Natal*.",
+    "start": 16.347,
+    "end": 17.322
    }
   ]
  },
  {
   "id": "s8",
-  "text": "Ah, e se vocês dois usam o mesmo banco? Aí o dinheiro nem passa pelo Banco Central. O próprio banco tira de uma conta e põe na outra.",
-  "speech_end": 7.988,
+  "text": "Ah, e se você e o seu amigo têm conta no mesmo banco? Aí o dinheiro nem passa pelo Banco Central. O próprio banco tira os cinquenta reais da sua conta e põe na conta do seu amigo.",
+  "speech_end": 8.638,
   "cues": [
    {
     "id": "c_mesmo",
+    "part": 0,
+    "text": "Ah, e se você e o seu amigo",
     "start": 0.0,
-    "end": 2.218
+    "end": 1.277
+   },
+   {
+    "id": "c_mesmo",
+    "part": 1,
+    "text": "têm conta no *mesmo banco*?",
+    "start": 1.312,
+    "end": 2.345
    },
    {
     "id": "c_nempassa",
-    "start": 2.682,
-    "end": 4.807
+    "part": 0,
+    "text": "Aí o dinheiro *nem passa* pelo Banco Central.",
+    "start": 2.844,
+    "end": 4.598
    },
    {
     "id": "c_proprio",
-    "start": 5.062,
-    "end": 6.896
+    "part": 0,
+    "text": "O próprio banco tira os 50 reais da sua conta",
+    "start": 5.178,
+    "end": 7.221
    },
    {
     "id": "c_outra",
-    "start": 6.954,
-    "end": 7.988
+    "part": 0,
+    "text": "e põe na conta do seu amigo.",
+    "start": 7.279,
+    "end": 8.638
    }
   ]
  },
  {
   "id": "s9",
-  "text": "Comenta o que você quer que eu explique no próximo.",
-  "speech_end": 2.508,
+  "text": "Comenta o que você quer que eu explique no próximo vídeo.",
+  "speech_end": 2.322,
   "cues": [
    {
     "id": "c_comenta",
+    "part": 0,
+    "text": "*Comenta* o que você quer",
     "start": 0.0,
-    "end": 1.173
+    "end": 0.917
    },
    {
     "id": "c_proximo",
-    "start": 1.231,
-    "end": 2.508
+    "part": 0,
+    "text": "que eu explique no *próximo* vídeo.",
+    "start": 0.964,
+    "end": 2.322
    }
   ]
  }

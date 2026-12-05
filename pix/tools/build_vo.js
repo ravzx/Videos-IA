@@ -1,7 +1,7 @@
 // Lê voz/timing.json e gera vo.js: novos tempos de cena/legenda + mapa de tempo (novo -> roteiro original)
 const fs = require('fs'); const { SCENES, CUE } = require('../cues.js');
 const tm = JSON.parse(fs.readFileSync(__dirname + '/../voz/timing.json'));
-const LEAD = 0.3, TAIL = 0.6, MIN = { s9: 4.0 };
+const LEAD = 0.2, TAIL = 0.3, MIN = { s9: 3.4 };
 let t = 0; const knots = [[0, 0]], cues = [], scenes = [];
 for (const sc of SCENES) {
   const m = tm.find(x => x.id === sc.id);
@@ -10,8 +10,8 @@ for (const sc of SCENES) {
   if (knots[knots.length - 1][1] !== sc.start) knots.push([t, sc.start]);
   for (const c of m.cues) {
     const ns = t + LEAD + c.start, ne = t + LEAD + c.end;
-    knots.push([ns, CUE[c.id].start]);
-    cues.push({ id: c.id, scene: sc.id, text: CUE[c.id].text, start: +ns.toFixed(3), end: +(ne + 0.25).toFixed(3) });
+    if (!c.part) knots.push([ns, CUE[c.id].start]);
+    cues.push({ id: c.id, scene: sc.id, text: c.text ?? CUE[c.id].text, start: +ns.toFixed(3), end: +(ne + 0.25).toFixed(3) });
   }
   t += len;
 }
