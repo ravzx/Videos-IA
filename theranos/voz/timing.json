@@ -1,0 +1,387 @@
+[
+ {
+  "id": "s1",
+  "text": "Como fazer uma empresa valer bilhões sem ter produto? Simples. Você pega uma caixa vazia, diz que ela vai mudar o mundo e pede dinheiro pros investidores.",
+  "speech_end": 10.124,
+  "cues": [
+   {
+    "id": "c_como",
+    "part": 0,
+    "text": "Como fazer uma empresa valer *bilhões*",
+    "start": 0.0,
+    "end": 2.043
+   },
+   {
+    "id": "c_como",
+    "part": 1,
+    "text": "sem ter *produto*?",
+    "start": 2.125,
+    "end": 3.17
+   },
+   {
+    "id": "c_simples",
+    "part": 0,
+    "text": "*Simples.*",
+    "start": 3.866,
+    "end": 4.505
+   },
+   {
+    "id": "c_caixa",
+    "part": 0,
+    "text": "Você pega uma *caixa vazia*,",
+    "start": 5.016,
+    "end": 6.653
+   },
+   {
+    "id": "c_caixa",
+    "part": 1,
+    "text": "diz que ela vai *mudar o mundo*",
+    "start": 6.827,
+    "end": 8.185
+   },
+   {
+    "id": "c_pede",
+    "part": 0,
+    "text": "e pede *dinheiro* pros *investidores*.",
+    "start": 8.208,
+    "end": 10.124
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Parece piada. Mas uma empresa americana chamada Theranos fez quase isso e chegou a valer nove bilhões de dólares.",
+  "speech_end": 7.059,
+  "cues": [
+   {
+    "id": "c_piada",
+    "part": 0,
+    "text": "Parece piada.",
+    "start": 0.0,
+    "end": 0.929
+   },
+   {
+    "id": "c_theranos",
+    "part": 0,
+    "text": "Mas uma empresa americana chamada *Theranos*",
+    "start": 1.37,
+    "end": 3.564
+   },
+   {
+    "id": "c_theranos",
+    "part": 1,
+    "text": "fez quase isso",
+    "start": 3.843,
+    "end": 4.667
+   },
+   {
+    "id": "c_valer",
+    "part": 0,
+    "text": "e chegou a valer",
+    "start": 4.69,
+    "end": 5.399
+   },
+   {
+    "id": "c_valer",
+    "part": 1,
+    "text": "*9 bilhões de dólares*.",
+    "start": 5.515,
+    "end": 7.059
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "Em dois mil e três, uma estudante de dezenove anos chamada Elizabeth Holmes largou a faculdade de Stanford e fundou a Theranos. A promessa era fazer centenas de exames de sangue com só uma picadinha no dedo, em vez de tirar sangue com agulha no braço.",
+  "speech_end": 16.951,
+  "cues": [
+   {
+    "id": "c_2003",
+    "part": 0,
+    "text": "Em *2003*, uma estudante de *19 anos*",
+    "start": 0.0,
+    "end": 3.297
+   },
+   {
+    "id": "c_2003",
+    "part": 1,
+    "text": "chamada *Elizabeth Holmes*",
+    "start": 3.32,
+    "end": 4.772
+   },
+   {
+    "id": "c_largou",
+    "part": 0,
+    "text": "largou a faculdade de *Stanford*",
+    "start": 5.097,
+    "end": 6.85
+   },
+   {
+    "id": "c_largou",
+    "part": 1,
+    "text": "e fundou a *Theranos*.",
+    "start": 6.931,
+    "end": 8.324
+   },
+   {
+    "id": "c_promessa",
+    "part": 0,
+    "text": "A promessa era fazer",
+    "start": 8.835,
+    "end": 10.077
+   },
+   {
+    "id": "c_promessa",
+    "part": 1,
+    "text": "*centenas de exames de sangue*",
+    "start": 10.136,
+    "end": 11.784
+   },
+   {
+    "id": "c_picada",
+    "part": 0,
+    "text": "com só uma *picadinha no dedo*,",
+    "start": 12.028,
+    "end": 13.92
+   },
+   {
+    "id": "c_picada",
+    "part": 1,
+    "text": "em vez de tirar sangue com *agulha no braço*.",
+    "start": 14.129,
+    "end": 16.951
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "A máquina que ia fazer esses exames se chamava Edison. A empresa levantou mais de setecentos milhões de dólares com investidores, e em dois mil e quinze a revista Forbes chamou a Elizabeth de a bilionária mais jovem dos Estados Unidos que fez fortuna sozinha.",
+  "speech_end": 17.229,
+  "cues": [
+   {
+    "id": "c_edison",
+    "part": 0,
+    "text": "A máquina que ia fazer esses exames",
+    "start": 0.0,
+    "end": 2.043
+   },
+   {
+    "id": "c_edison",
+    "part": 1,
+    "text": "se chamava *Edison*.",
+    "start": 2.287,
+    "end": 3.669
+   },
+   {
+    "id": "c_700",
+    "part": 0,
+    "text": "A empresa levantou mais de *700 milhões de dólares*",
+    "start": 4.272,
+    "end": 7.419
+   },
+   {
+    "id": "c_700",
+    "part": 1,
+    "text": "com investidores,",
+    "start": 7.465,
+    "end": 8.533
+   },
+   {
+    "id": "c_forbes",
+    "part": 0,
+    "text": "e em *2015* a revista *Forbes*",
+    "start": 8.858,
+    "end": 11.552
+   },
+   {
+    "id": "c_forbes",
+    "part": 1,
+    "text": "chamou a Elizabeth",
+    "start": 11.668,
+    "end": 12.771
+   },
+   {
+    "id": "c_jovem",
+    "part": 0,
+    "text": "de a *bilionária mais jovem* dos Estados Unidos",
+    "start": 12.841,
+    "end": 15.534
+   },
+   {
+    "id": "c_jovem",
+    "part": 1,
+    "text": "que fez fortuna sozinha.",
+    "start": 15.569,
+    "end": 17.229
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "Só que a máquina não funcionava direito. Por trás das paredes, a maioria dos exames era feita em máquinas comuns compradas de outras empresas. E muitos resultados saíam errados.",
+  "speech_end": 11.889,
+  "cues": [
+   {
+    "id": "c_naofunc",
+    "part": 0,
+    "text": "Só que a máquina",
+    "start": 0.0,
+    "end": 0.755
+   },
+   {
+    "id": "c_naofunc",
+    "part": 1,
+    "text": "*não funcionava direito*.",
+    "start": 0.801,
+    "end": 2.148
+   },
+   {
+    "id": "c_paredes",
+    "part": 0,
+    "text": "Por trás das paredes,",
+    "start": 2.589,
+    "end": 3.913
+   },
+   {
+    "id": "c_paredes",
+    "part": 1,
+    "text": "a maioria dos exames era feita",
+    "start": 4.156,
+    "end": 5.933
+   },
+   {
+    "id": "c_comuns",
+    "part": 0,
+    "text": "em *máquinas comuns*",
+    "start": 5.956,
+    "end": 7.047
+   },
+   {
+    "id": "c_comuns",
+    "part": 1,
+    "text": "compradas de outras empresas.",
+    "start": 7.221,
+    "end": 9.067
+   },
+   {
+    "id": "c_errados",
+    "part": 0,
+    "text": "E muitos resultados",
+    "start": 9.276,
+    "end": 10.519
+   },
+   {
+    "id": "c_errados",
+    "part": 1,
+    "text": "saíam *errados*.",
+    "start": 10.67,
+    "end": 11.889
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "Em dois mil e quinze, ex-funcionários contaram tudo pra um jornalista do Wall Street Journal, que publicou a história. A Forbes revisou a fortuna dela pra zero. A empresa fechou em dois mil e dezoito. E em dois mil e vinte e dois, a Elizabeth foi condenada por enganar investidores e pegou onze anos e três meses de prisão.",
+  "speech_end": 20.898,
+  "cues": [
+   {
+    "id": "c_ex",
+    "part": 0,
+    "text": "Em *2015*, *ex-funcionários* contaram tudo",
+    "start": 0.0,
+    "end": 3.1
+   },
+   {
+    "id": "c_ex",
+    "part": 1,
+    "text": "pra um jornalista do *Wall Street Journal*,",
+    "start": 3.146,
+    "end": 5.306
+   },
+   {
+    "id": "c_publicou",
+    "part": 0,
+    "text": "que publicou a história.",
+    "start": 5.457,
+    "end": 6.78
+   },
+   {
+    "id": "c_zero",
+    "part": 0,
+    "text": "A Forbes revisou a fortuna dela",
+    "start": 7.384,
+    "end": 9.497
+   },
+   {
+    "id": "c_zero",
+    "part": 1,
+    "text": "pra *zero*.",
+    "start": 9.578,
+    "end": 10.414
+   },
+   {
+    "id": "c_fechou",
+    "part": 0,
+    "text": "A empresa *fechou em 2018*.",
+    "start": 10.739,
+    "end": 12.91
+   },
+   {
+    "id": "c_2022",
+    "part": 0,
+    "text": "E em *2022*, a Elizabeth foi *condenada*",
+    "start": 13.154,
+    "end": 16.626
+   },
+   {
+    "id": "c_2022",
+    "part": 1,
+    "text": "por enganar investidores",
+    "start": 16.672,
+    "end": 17.914
+   },
+   {
+    "id": "c_prisao",
+    "part": 0,
+    "text": "e pegou *11 anos e 3 meses* de prisão.",
+    "start": 17.984,
+    "end": 20.898
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "Ou seja: ela vendeu bilhões em promessa, mas nunca entregou o produto. Comenta o que você quer que eu explique no próximo.",
+  "speech_end": 8.406,
+  "cues": [
+   {
+    "id": "c_ouseja",
+    "part": 0,
+    "text": "Ou seja: ela vendeu *bilhões em promessa*,",
+    "start": 0.0,
+    "end": 3.042
+   },
+   {
+    "id": "c_ouseja",
+    "part": 1,
+    "text": "mas nunca entregou o *produto*.",
+    "start": 3.286,
+    "end": 4.992
+   },
+   {
+    "id": "c_comenta",
+    "part": 0,
+    "text": "*Comenta* o que você quer",
+    "start": 5.596,
+    "end": 6.873
+   },
+   {
+    "id": "c_comenta",
+    "part": 1,
+    "text": "que eu explique no *próximo*.",
+    "start": 6.92,
+    "end": 8.406
+   }
+  ]
+ }
+]
