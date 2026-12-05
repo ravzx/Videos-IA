@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como vender um vinho de 10 mil reais?</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { height: 100vh; width: calc(100vh * 9 / 16); max-width: 100vw; max-height: calc(100vw * 16 / 9); display: block; }
+  #hint { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column;
+          color: #eaf7f6; font: 600 18px Inter, system-ui, sans-serif; background: rgba(0,0,0,.55); cursor: pointer; text-align: center; gap: 10px; }
+  #hint b { font-size: 26px; color: #e8b84a; }
+  body.render #hint { display: none; }
+  body.render canvas { width: 1080px; height: 1920px; max-width: none; max-height: none; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="hint"><b>Clique para começar</b><span>F = tela cheia · Espaço = pausar · ← → = voltar/avançar 5 s · R = reiniciar</span></div>
+<script src="cues.js"></script>
+<script src="vo.js"></script>
+<script src="anim.js"></script>
+<script>
+(function () {
+  const q = new URLSearchParams(location.search);
+  if (q.has('nocap')) window.NOCAP = true;
+  if (q.has('render')) { document.body.classList.add('render'); window.READY = document.fonts.ready; return; }
+  let start = null, offset = parseFloat(q.get('t') || '0'), paused = true, pausedAt = offset;
+  const now = () => performance.now() / 1000;
+  const cur = () => paused ? pausedAt : Math.min(window.DUR, now() - start);
+  function loop() { render(cur()); requestAnimationFrame(loop); }
+  document.fonts.ready.then(() => { render(offset); loop(); });
+  function play() { start = now() - pausedAt; paused = false; }
+  document.getElementById('hint').onclick = () => { document.getElementById('hint').style.display = 'none'; play(); };
+  addEventListener('keydown', e => {
+    if (e.key === ' ') { if (paused) play(); else { pausedAt = cur(); paused = true; } }
+    else if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+      const d = e.key === 'ArrowRight' ? 5 : -5; const c = Math.max(0, Math.min(window.DUR, cur() + d));
+      pausedAt = c; if (!paused) start = now() - c;
+    } else if (e.key === 'r' || e.key === 'R') { pausedAt = 0; start = now(); }
+    else if (e.key === 'f' || e.key === 'F') { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen(); }
+  });
+})();
+</script>
+</body>
+</html>
