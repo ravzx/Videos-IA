@@ -28,5 +28,10 @@ Para mudar texto/tempo de uma fala, edite `cues.js` (as animações acompanham o
 `voz/` tem o áudio de cada cena e `voz/timing.json` o tempo de cada fala. `vo.js` (gerado por `tools/build_vo.js`)
 remapeia o tempo da animação pra que cada momento visual caia na frase certa.
 Refazer tudo: `python3 tools/voice.py <scenes.json> voz` → `node tools/build_vo.js` → `node tools/srt.js` →
-`node tools/render.js mudo.mp4` → `tools/mix.sh mudo.mp4 pix-por-dentro.mp4`.
+`node tools/render.js mudo.mp4` → `python3 tools/mix.py mudo.mp4 pix-por-dentro.mp4`.
 `index.html?novo` toca a versão com os tempos do roteiro original.
+
+## Efeitos sonoros
+`sfx/biblioteca.json` = efeitos (prompt + duração) gerados na ElevenLabs por `tools/sfx_gen.py`.
+`sfx/eventos.json` = `[tempo no roteiro original, efeito, volume em dB]`; `tools/mix.py` remapeia para o tempo do vídeo,
+normaliza cada efeito e abaixa os efeitos automaticamente quando a voz fala.

@@ -1,0 +1,130 @@
+{
+ "tap": [
+  "single crisp smartphone touchscreen tap, UI button press click, clean, dry, no background",
+  0.5
+ ],
+ "freeze": [
+  "magical time freeze effect, icy shimmering crystalline whoosh that stops suddenly, cinematic, short",
+  1.6
+ ],
+ "pop": [
+  "bright playful bubble pop, short cartoon UI pop, clean",
+  0.5
+ ],
+ "whoosh": [
+  "fast clean airy swoosh transition, motion graphics whoosh, short",
+  0.8
+ ],
+ "whoosh_big": [
+  "long smooth cinematic camera zoom whoosh, airy rising swoosh, motion graphics transition",
+  2.0
+ ],
+ "sparkle": [
+  "soft magical sparkle shimmer trail, light chimes, short",
+  1.2
+ ],
+ "question": [
+  "cartoon curious question boing, light playful wobble sound",
+  0.7
+ ],
+ "drawer": [
+  "metal filing cabinet drawer sliding open smoothly, short",
+  1.0
+ ],
+ "card": [
+  "paper card flip and slide on table, crisp, short",
+  0.6
+ ],
+ "ding": [
+  "soft positive app notification blip, single clean digital ding, modern UI",
+  0.6
+ ],
+ "key": [
+  "single soft smartphone keypad digit tap sound, subtle click",
+  0.3
+ ],
+ "hydraulic": [
+  "futuristic mechanical roof lifting, smooth hydraulic servo whir, sci-fi, short",
+  1.5
+ ],
+ "scanner": [
+  "security scanner laser sweep hum, electronic scanning beam, steady, sci-fi",
+  4.0
+ ],
+ "check": [
+  "satisfying confirmation checkmark UI sound, short positive blip",
+  0.5
+ ],
+ "warning": [
+  "two short soft amber warning beeps, gentle alert, UI, not harsh",
+  1.0
+ ],
+ "success": [
+  "bright success chime, approved, positive uplifting UI jingle, very short",
+  1.0
+ ],
+ "traffic": [
+  "busy city traffic jam ambience with distant car horns, congested road",
+  3.0
+ ],
+ "tunnel": [
+  "whoosh entering a tunnel, airy doppler pass, short",
+  1.2
+ ],
+ "lock": [
+  "digital security seal lock click with small electronic confirm tone",
+  0.7
+ ],
+ "arrive": [
+  "futuristic digital data arrival chime, soft electronic",
+  0.9
+ ],
+ "beep_scan": [
+  "short electronic scanning beep sequence, computer reading data",
+  1.2
+ ],
+ "send": [
+  "message sent whoosh, quick digital send swoosh",
+  0.7
+ ],
+ "counter": [
+  "fast digital counter number ticking rolling up, slot counter ticks",
+  1.6
+ ],
+ "stamp": [
+  "loud punchy rubber stamp hitting paper on a wooden desk, strong impact thud, close mic, cinematic hit",
+  0.9
+ ],
+ "vibrate": [
+  "smartphone vibrating buzz on hand, short double vibration",
+  1.2
+ ],
+ "notify": [
+  "pleasant generic smartphone notification chime, money received, modern, short",
+  1.0
+ ],
+ "tick": [
+  "stopwatch ticking, three quick clock ticks",
+  1.0
+ ],
+ "alarm_low": [
+  "low tension synth stinger, subtle red alert tone, short",
+  1.2
+ ],
+ "swarm": [
+  "digital data swarm ambience, many tiny electronic blips flying, futuristic network activity",
+  6.0
+ ],
+ "clock_fast": [
+  "clock ticking very fast, time lapse clock spinning, short",
+  2.5
+ ],
+ "clunk": [
+  "wooden toy block dropping into a wooden box, clear close-up knock, single hit",
+  0.5
+ ],
+ "typing": [
+  "chat typing indicator bubble sound, soft playful blips",
+  1.0
+ ]
+}
