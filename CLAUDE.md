@@ -14,6 +14,11 @@ O público é brasileiro comum, que nunca pensou no assunto. Ao escrever ou adap
 - Se o roteiro do usuário vier telegráfico, proponha a versão explicada antes de gerar a voz e mostre as mudanças.
 - Nunca invente números, estatísticas, porcentagens ou nomes de bancos: use só os do roteiro.
 
+## Chamada final (CTA) padrão
+- Todo vídeo termina com a fala: **"Me segue aqui se quiser ver mais histórias como essa."**
+  Se o roteiro do usuário trouxer outra CTA (ex.: "Comenta o que você quer que eu explique no próximo"), trocar por essa, a menos que ele peça outra explicitamente.
+- Visual da CTA: botão "+ SEGUIR" na cor de destaque, uma mãozinha toca e ele vira "✓ SEGUINDO" com brilho (ver `scene7` em `piloto/anim_scenes.js`); som: pop, toque e "success".
+
 ## Formato
 - Deixar livres a faixa de baixo (~20%) e a lateral direita (interface do TikTok/Reels).
 - Legibilidade primeiro: nenhum texto cortado, coberto ou com caixa por cima.
