@@ -1,0 +1,78 @@
+{
+ "pop": [
+  "bright playful bubble pop, short cartoon UI pop, clean",
+  0.5
+ ],
+ "ding": [
+  "soft positive app notification blip, single clean digital ding, modern UI",
+  0.6
+ ],
+ "whoosh": [
+  "fast clean airy swoosh transition, motion graphics whoosh, short",
+  0.8
+ ],
+ "whoosh_big": [
+  "long smooth cinematic camera zoom whoosh, airy rising swoosh, motion graphics transition",
+  2.0
+ ],
+ "sparkle": [
+  "soft magical sparkle shimmer trail, light chimes, short",
+  1.2
+ ],
+ "check": [
+  "satisfying confirmation checkmark UI sound, short positive blip",
+  0.5
+ ],
+ "tap": [
+  "single crisp smartphone touchscreen tap, UI button press click, clean, dry, no background",
+  0.5
+ ],
+ "success": [
+  "bright success chime, approved, positive uplifting UI jingle, very short",
+  1.0
+ ],
+ "rise": [
+  "rising tension whoosh, ascending tone",
+  1.5
+ ],
+ "error": [
+  "short negative UI error buzz, denied, game wrong answer",
+  0.5
+ ],
+ "counter": [
+  "fast digital counter number ticking rolling up, slot counter ticks",
+  1.6
+ ],
+ "jet": [
+  "distant airplane flying high overhead, soft far jet rumble passing by",
+  3.0
+ ],
+ "engine": [
+  "close jet engine turbine whine and roar, steady",
+  2.5
+ ],
+ "freeze": [
+  "ice crystals forming, delicate crackling freeze shimmer",
+  1.2
+ ],
+ "drop": [
+  "descending cartoon tone, temperature dropping, short",
+  1.0
+ ],
+ "alert": [
+  "airplane cockpit warning chime, two tone caution alert, clean",
+  1.2
+ ],
+ "cabin": [
+  "airplane cockpit cruise ambience, soft steady engine hum",
+  3.0
+ ],
+ "tick": [
+  "fast clock ticking, tense countdown ticks",
+  1.6
+ ],
+ "cash": [
+  "short cash register ka-ching coin sound",
+  0.8
+ ]
+}

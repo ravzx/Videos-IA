@@ -1,0 +1,415 @@
+[
+ {
+  "id": "s1",
+  "text": "O que é aquele risco branco que o avião deixa no céu?",
+  "speech_end": 2.972,
+  "cues": [
+   {
+    "id": "c_risco",
+    "part": 0,
+    "text": "O que é aquele *risco branco*",
+    "start": 0.0,
+    "end": 1.428
+   },
+   {
+    "id": "c_risco",
+    "part": 1,
+    "text": "que o avião deixa no céu?",
+    "start": 1.474,
+    "end": 2.972
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "Não é fumaça. Quando o motor do avião queima combustível, sai muito vapor de água quente. Lá em cima, a uns dez quilômetros de altura, o ar fica a mais de quarenta graus abaixo de zero. Nesse frio, o vapor congela em segundos e vira cristal de gelo. Ou seja: aquele risco é uma nuvem feita pelo avião.",
+  "speech_end": 21.316,
+  "cues": [
+   {
+    "id": "c_fumaca",
+    "part": 0,
+    "text": "Não é *fumaça*.",
+    "start": 0.0,
+    "end": 1.033
+   },
+   {
+    "id": "c_motor",
+    "part": 0,
+    "text": "Quando o motor do avião queima combustível,",
+    "start": 1.277,
+    "end": 3.611
+   },
+   {
+    "id": "c_motor",
+    "part": 1,
+    "text": "sai muito *vapor de água quente*.",
+    "start": 3.855,
+    "end": 5.724
+   },
+   {
+    "id": "c_frio",
+    "part": 0,
+    "text": "Lá em cima, a uns *10 quilômetros* de altura,",
+    "start": 6.165,
+    "end": 8.905
+   },
+   {
+    "id": "c_frio",
+    "part": 1,
+    "text": "o ar fica a *mais de 40 graus abaixo de zero*.",
+    "start": 9.23,
+    "end": 12.701
+   },
+   {
+    "id": "c_congela",
+    "part": 0,
+    "text": "Nesse frio, o vapor *congela em segundos*",
+    "start": 13.142,
+    "end": 15.755
+   },
+   {
+    "id": "c_congela",
+    "part": 1,
+    "text": "e vira *cristal de gelo*.",
+    "start": 15.964,
+    "end": 17.438
+   },
+   {
+    "id": "c_nuvem",
+    "part": 0,
+    "text": "Ou seja: aquele risco é",
+    "start": 17.88,
+    "end": 19.61
+   },
+   {
+    "id": "c_nuvem",
+    "part": 1,
+    "text": "uma *nuvem feita pelo avião*.",
+    "start": 19.644,
+    "end": 21.316
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "Essa é a comandante Carla. Hoje ela está pilotando um voo lotado de São Paulo pra Salvador. Tudo tranquilo, até que aparece um aviso na tela da cabine.",
+  "speech_end": 9.613,
+  "cues": [
+   {
+    "id": "c_carla",
+    "part": 0,
+    "text": "Essa é a *comandante Carla*.",
+    "start": 0.0,
+    "end": 1.66
+   },
+   {
+    "id": "c_voo",
+    "part": 0,
+    "text": "Hoje ela está pilotando um voo lotado",
+    "start": 1.985,
+    "end": 4.18
+   },
+   {
+    "id": "c_voo",
+    "part": 1,
+    "text": "de *São Paulo* pra *Salvador*.",
+    "start": 4.214,
+    "end": 5.677
+   },
+   {
+    "id": "c_tudo",
+    "part": 0,
+    "text": "Tudo tranquilo, até que aparece",
+    "start": 6.002,
+    "end": 7.802
+   },
+   {
+    "id": "c_tudo",
+    "part": 1,
+    "text": "um *aviso* na tela da cabine.",
+    "start": 7.86,
+    "end": 9.613
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "O aviso diz que, na altura em que o avião está, o ar está muito úmido. Isso quer dizer que o risco que o avião vai deixar não vai sumir. Ele vai ficar horas no céu e se espalhar até virar uma nuvem de verdade.",
+  "speech_end": 14.303,
+  "cues": [
+   {
+    "id": "c_umido",
+    "part": 0,
+    "text": "O aviso diz que, na altura em que o avião está,",
+    "start": 0.0,
+    "end": 3.03
+   },
+   {
+    "id": "c_umido",
+    "part": 1,
+    "text": "o ar está *muito úmido*.",
+    "start": 3.239,
+    "end": 4.737
+   },
+   {
+    "id": "c_sumir",
+    "part": 0,
+    "text": "Isso quer dizer que o risco que o avião vai deixar",
+    "start": 5.248,
+    "end": 7.906
+   },
+   {
+    "id": "c_sumir",
+    "part": 1,
+    "text": "*não vai sumir*.",
+    "start": 8.081,
+    "end": 9.091
+   },
+   {
+    "id": "c_horas",
+    "part": 0,
+    "text": "Ele vai ficar *horas* no céu",
+    "start": 9.787,
+    "end": 11.32
+   },
+   {
+    "id": "c_horas",
+    "part": 1,
+    "text": "e se espalhar até virar uma *nuvem de verdade*.",
+    "start": 11.471,
+    "end": 14.303
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "E essa nuvem tem um problema: ela funciona como um cobertor em volta do planeta. Ela segura o calor que devia sair da Terra. Segundo a ONU, a Organização das Nações Unidas, esses riscos respondem por cerca de um terço de todo o aquecimento causado pelos aviões.",
+  "speech_end": 17.183,
+  "cues": [
+   {
+    "id": "c_problema",
+    "part": 0,
+    "text": "E essa nuvem tem um *problema*:",
+    "start": 0.0,
+    "end": 1.521
+   },
+   {
+    "id": "c_cobertor",
+    "part": 0,
+    "text": "ela funciona como um *cobertor*",
+    "start": 1.73,
+    "end": 3.495
+   },
+   {
+    "id": "c_cobertor",
+    "part": 1,
+    "text": "em volta do planeta.",
+    "start": 3.529,
+    "end": 4.725
+   },
+   {
+    "id": "c_calor",
+    "part": 0,
+    "text": "Ela *segura o calor*",
+    "start": 5.236,
+    "end": 6.397
+   },
+   {
+    "id": "c_calor",
+    "part": 1,
+    "text": "que devia sair da Terra.",
+    "start": 6.455,
+    "end": 7.802
+   },
+   {
+    "id": "c_onu",
+    "part": 0,
+    "text": "Segundo a *ONU*,",
+    "start": 8.243,
+    "end": 9.346
+   },
+   {
+    "id": "c_onu",
+    "part": 1,
+    "text": "a Organização das Nações Unidas,",
+    "start": 9.555,
+    "end": 11.424
+   },
+   {
+    "id": "c_terco",
+    "part": 0,
+    "text": "esses riscos respondem por *cerca de um terço*",
+    "start": 11.598,
+    "end": 14.245
+   },
+   {
+    "id": "c_terco",
+    "part": 1,
+    "text": "de todo o *aquecimento causado pelos aviões*.",
+    "start": 14.454,
+    "end": 17.183
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "text": "Só que tem uma saída. Se a Carla mudar a altitude do avião, ele sai da faixa de ar úmido e o risco some rápido. Mas, pra isso, o avião gasta mais combustível. E mais combustível é mais gasto pra empresa e mais poluição saindo do motor.",
+  "speech_end": 16.161,
+  "cues": [
+   {
+    "id": "c_saida",
+    "part": 0,
+    "text": "Só que tem uma *saída*.",
+    "start": 0.0,
+    "end": 1.474
+   },
+   {
+    "id": "c_mudar",
+    "part": 0,
+    "text": "Se a Carla *mudar a altitude* do avião,",
+    "start": 1.718,
+    "end": 4.052
+   },
+   {
+    "id": "c_mudar",
+    "part": 1,
+    "text": "ele sai da faixa de ar úmido e o risco *some rápido*.",
+    "start": 4.18,
+    "end": 7.558
+   },
+   {
+    "id": "c_comb",
+    "part": 0,
+    "text": "Mas, pra isso, o avião gasta",
+    "start": 8.069,
+    "end": 9.857
+   },
+   {
+    "id": "c_comb",
+    "part": 1,
+    "text": "*mais combustível*.",
+    "start": 9.915,
+    "end": 10.913
+   },
+   {
+    "id": "c_gasto",
+    "part": 0,
+    "text": "E mais combustível é *mais gasto* pra empresa",
+    "start": 11.088,
+    "end": 13.781
+   },
+   {
+    "id": "c_gasto",
+    "part": 1,
+    "text": "e *mais poluição* saindo do motor.",
+    "start": 13.955,
+    "end": 16.161
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "text": "A Carla tem poucos minutos pra decidir. Opção um: ela desvia, gasta mais combustível e não deixa a nuvem. Opção dois: ela segue na rota, economiza combustível e deixa o risco no céu.",
+  "speech_end": 15.232,
+  "cues": [
+   {
+    "id": "c_minutos",
+    "part": 0,
+    "text": "A Carla tem *poucos minutos* pra decidir.",
+    "start": 0.0,
+    "end": 2.496
+   },
+   {
+    "id": "c_op1",
+    "part": 0,
+    "text": "*Opção 1*: ela desvia, gasta mais combustível",
+    "start": 2.821,
+    "end": 6.966
+   },
+   {
+    "id": "c_op1",
+    "part": 1,
+    "text": "e *não deixa a nuvem*.",
+    "start": 7.117,
+    "end": 8.51
+   },
+   {
+    "id": "c_op2",
+    "part": 0,
+    "text": "*Opção 2*: ela segue na rota, economiza combustível",
+    "start": 9.021,
+    "end": 13.34
+   },
+   {
+    "id": "c_op2",
+    "part": 1,
+    "text": "e *deixa o risco* no céu.",
+    "start": 13.549,
+    "end": 15.232
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "text": "Agora é com vocês: comenta um ou dois. A opção mais comentada vai acontecer na parte dois. E lá eu mostro o que acontece de verdade quando os aviões tentam desviar. Me segue aqui se quiser ver mais histórias como essa.",
+  "speech_end": 12.957,
+  "cues": [
+   {
+    "id": "c_agora",
+    "part": 0,
+    "text": "Agora é com vocês:",
+    "start": 0.0,
+    "end": 1.347
+   },
+   {
+    "id": "c_agora",
+    "part": 1,
+    "text": "comenta *1* ou *2*.",
+    "start": 1.556,
+    "end": 2.705
+   },
+   {
+    "id": "c_parte2",
+    "part": 0,
+    "text": "A opção mais comentada",
+    "start": 3.146,
+    "end": 4.296
+   },
+   {
+    "id": "c_parte2",
+    "part": 1,
+    "text": "vai acontecer na *parte 2*.",
+    "start": 4.331,
+    "end": 5.851
+   },
+   {
+    "id": "c_verdade",
+    "part": 0,
+    "text": "E lá eu mostro o que acontece *de verdade*",
+    "start": 5.979,
+    "end": 8.15
+   },
+   {
+    "id": "c_verdade",
+    "part": 1,
+    "text": "quando os aviões tentam desviar.",
+    "start": 8.197,
+    "end": 9.834
+   },
+   {
+    "id": "c_comenta",
+    "part": 0,
+    "text": "Me *segue aqui*",
+    "start": 10.217,
+    "end": 10.855
+   },
+   {
+    "id": "c_comenta",
+    "part": 1,
+    "text": "se quiser ver *mais histórias como essa*.",
+    "start": 10.937,
+    "end": 12.957
+   }
+  ]
+ }
+]
