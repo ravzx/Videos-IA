@@ -1,6 +1,11 @@
 # O carro do leilão (Lucas)
 
-Animação 2D cartoon, vertical 1080x1920, 30 fps, 2:00. **Sem fala, sem narração e sem música**: só ambientes e efeitos (ElevenLabs sound-generation), mixados em -14 LUFS.
+Animação 2D cartoon, vertical 1080x1920, 30 fps, 1:59. Narração do Lucas em primeira pessoa (ElevenLabs, voz Liam, speed 1.1), ambientes e efeitos (ElevenLabs sound-generation), sem música, mixados em -14 LUFS.
+Duas versões: `o-carro-do-leilao.mp4` (com legenda) e `o-carro-do-leilao-sem-legenda.mp4`.
+
+- `roteiro.json` → falas; cada frase tem uma âncora (segundo do roteiro em que a imagem acontece)
+- `tools/voice.py` → gera `voz/` com timestamps; `tools/build_vo.js` → `vo.js` (time warp suave: cada frase começa na sua imagem)
+- `src/cap.js` → legendas (palavras-chave em verde-água); final com o botão + SEGUIR → ✓ SEGUINDO
 
 - `src/` → código da animação (`tools/build.sh` junta tudo em `anim.js`)
   - `base.js`: câmera com parallax (`layer(d, ...)`), estilo (contorno fino, cor chapada, sombra suave, luz de recorte, granulação)
@@ -9,7 +14,7 @@ Animação 2D cartoon, vertical 1080x1920, 30 fps, 2:00. **Sem fala, sem narraç
   - `scenes.js`: as 9 cenas; trocas sempre contínuas (pilha some revelando a rua, câmera entra pela porta do galpão, o sedã segue para a rua, parede passa na frente, câmera entra na tela, a onda vira a borda do colchão, a foto vira o cenário, o vidro do carro se divide)
 - `sfx/biblioteca.json` → prompts dos sons; `tools/sfx_gen.py` gera os que faltam
 - `tools/mix.py` → linha do tempo dos sons + loudnorm
-- Render: `NODE_PATH=$(npm root -g) node tools/render.js mudo.mp4 6 && python3 tools/mix.py mudo.mp4 o-carro-do-leilao.mp4`
+- Render: `python3 tools/voice.py && node tools/build_vo.js && ./tools/build.sh && NODE_PATH=$(npm root -g) node tools/render.js mudo.mp4 6 && python3 tools/mix.py mudo.mp4 o-carro-do-leilao.mp4` (sem legenda: `NOCAP=1` no render)`
 
 | Tempo | Cena | Sons |
 |---|---|---|
