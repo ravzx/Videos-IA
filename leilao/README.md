@@ -9,7 +9,7 @@ Animação 2D cartoon, vertical 1080x1920, 30 fps, 2:00. **Sem fala, sem narraç
   - `scenes.js`: as 9 cenas; trocas sempre contínuas (pilha some revelando a rua, câmera entra pela porta do galpão, o sedã segue para a rua, parede passa na frente, câmera entra na tela, a onda vira a borda do colchão, a foto vira o cenário, o vidro do carro se divide)
 - `sfx/biblioteca.json` → prompts dos sons; `tools/sfx_gen.py` gera os que faltam
 - `tools/mix.py` → linha do tempo dos sons + loudnorm
-- Render: `NODE_PATH=$(npm root -g) node tools/render.js mudo.mp4 6 && python3 tools/mix.py mudo.mp4 leilao.mp4`
+- Render: `NODE_PATH=$(npm root -g) node tools/render.js mudo.mp4 6 && python3 tools/mix.py mudo.mp4 o-carro-do-leilao.mp4`
 
 | Tempo | Cena | Sons |
 |---|---|---|
