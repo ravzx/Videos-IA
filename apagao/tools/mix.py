@@ -29,6 +29,7 @@ def peak(name):
         _peak[name] = float(re.search(r'max_volume: ([-0-9.]+)', o).group(1))
     return -1 - _peak[name]
 fmt = 'aformat=sample_rates=48000:channel_layouts=stereo'
+FX_DB, SCORE_DB = -9, -15            # efeitos e trilha bem abaixo da voz (a narração fica na frente)
 inp, filt = [], []
 segs = [s for s in VO['segs'] if os.path.exists(f"{root}/voz/{s['file']}.mp3")]  # cena sem voz gerada ainda fica de fora
 for i, sg in enumerate(segs):
@@ -50,14 +51,14 @@ for j, (t, name, db, dur, fin, fo) in enumerate(EV):
         ch += f',aloop=loop=-1:size=2e6,atrim=0:{dv:.3f},asetpts=PTS-STARTPTS'
         if fin: ch += f',afade=t=in:d={fin}'
         if fo: ch += f',afade=t=out:st={max(0, dv - fo):.2f}:d={fo}'
-    ch += f',volume={db + peak(name):.1f}dB,adelay={ms}|{ms}[e{j}]'
+    ch += f',volume={db + FX_DB + peak(name):.1f}dB,adelay={ms}|{ms}[e{j}]'
     filt.append(ch)
 ks = n + len(EV); inp += ['-i', f('score')]
-filt.append(f'[{ks}:a]{fmt},volume={-7 + peak("score"):.1f}dB[sc]')
+filt.append(f'[{ks}:a]{fmt},volume={SCORE_DB + peak("score"):.1f}dB[sc]')
 filt.append(''.join(f'[v{i}]' for i in range(nv)) + f'amix=inputs={nv}:normalize=0,apad,atrim=0:{VO['total']},asplit=3[vo][vsc][vsc2]')
 filt.append(''.join(f'[e{j}]' for j in range(len(EV))) + ''.join(radio) + f'amix=inputs={len(EV) + len(radio)}:normalize=0[fx]')
-filt.append('[fx][vsc]sidechaincompress=threshold=0.03:ratio=4:attack=15:release=400[fxd]')
-filt.append('[sc][vsc2]sidechaincompress=threshold=0.04:ratio=2.5:attack=30:release=600[scd]')
+filt.append('[fx][vsc]sidechaincompress=threshold=0.02:ratio=6:attack=10:release=500[fxd]')
+filt.append('[sc][vsc2]sidechaincompress=threshold=0.02:ratio=4:attack=20:release=700[scd]')
 filt.append(f"[vo][fxd][scd]amix=inputs=3:normalize=0,atrim=0:{VO['total']},loudnorm=I=-14:TP=-1.5:LRA=11[a]")
 cmd = ['ffmpeg', '-loglevel', 'error', '-y', '-i', sys.argv[1], *inp, '-filter_complex', ';'.join(filt),
        '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', sys.argv[2]]
