@@ -1,0 +1,281 @@
+[
+ {
+  "id": "s1",
+  "start": 0,
+  "end": 12,
+  "lines": [
+   {
+    "id": "a1",
+    "anchor": 0.6,
+    "text": "Esse é o *Gabriel*.",
+    "start": 0.03,
+    "end": 1.132
+   },
+   {
+    "id": "a2",
+    "anchor": 2.4,
+    "text": "Ele tem 27 anos | e trabalha como *eletricista*.",
+    "start": 1.902,
+    "end": 4.922
+   },
+   {
+    "id": "a3",
+    "anchor": 6.8,
+    "text": "Até o dia *14 de março*, | a vida dele era normal.",
+    "start": 5.443,
+    "end": 8.456
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "start": 12,
+  "end": 26,
+  "lines": [
+   {
+    "id": "b1",
+    "anchor": 12.4,
+    "text": "Naquele dia, | uma *tempestade solar gigante* | atingiu a Terra.",
+    "start": 0.03,
+    "end": 4.142
+   },
+   {
+    "id": "b2",
+    "anchor": 16.8,
+    "text": "Em segundos, queimou *transformadores, satélites* | e *redes elétricas* do planeta inteiro.",
+    "start": 4.446,
+    "end": 9.769
+   },
+   {
+    "id": "b3",
+    "anchor": 21.6,
+    "text": "O mundo ficou *sem energia*.",
+    "start": 10.406,
+    "end": 12.184
+   },
+   {
+    "id": "b4",
+    "anchor": 23.6,
+    "text": "E ninguém sabia | quando ela ia voltar.",
+    "start": 12.688,
+    "end": 14.598
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "start": 26,
+  "end": 40,
+  "lines": [
+   {
+    "id": "c1",
+    "anchor": 26.5,
+    "text": "Sem energia, | as *bombas de água* pararam.",
+    "start": 0.03,
+    "end": 2.512
+   },
+   {
+    "id": "c2",
+    "anchor": 30.6,
+    "text": "Os mercados ficaram *sem estoque* | em três dias.",
+    "start": 2.824,
+    "end": 5.83
+   },
+   {
+    "id": "c3",
+    "anchor": 35.0,
+    "text": "As pessoas começaram | a *brigar por comida*.",
+    "start": 6.148,
+    "end": 8.512
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "start": 40,
+  "end": 54,
+  "lines": [
+   {
+    "id": "d1",
+    "anchor": 40.5,
+    "text": "O Gabriel *trancou a porta* de casa | e *racionou* tudo o que tinha:",
+    "start": 0.03,
+    "end": 3.39
+   },
+   {
+    "id": "d2",
+    "anchor": 45.2,
+    "text": "arroz, enlatados | e alguns *galões de água*.",
+    "start": 3.857,
+    "end": 6.762
+   },
+   {
+    "id": "d3",
+    "anchor": 49.6,
+    "text": "Cada dia, | *um pouco menos*.",
+    "start": 7.323,
+    "end": 8.862
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "start": 54,
+  "end": 70,
+  "lines": [
+   {
+    "id": "e1",
+    "anchor": 54.5,
+    "text": "No dia 30, | a *comida acabou*.",
+    "start": 0.03,
+    "end": 2.131
+   },
+   {
+    "id": "e2",
+    "anchor": 57.2,
+    "text": "Mas naquela noite, o Gabriel conseguiu ligar | um *rádio velho* com uma *bateria de carro*.",
+    "start": 2.852,
+    "end": 7.58
+   },
+   {
+    "id": "e3",
+    "anchor": 62.2,
+    "text": "E ouviu uma voz:",
+    "start": 8.076,
+    "end": 9.053
+   },
+   {
+    "id": "e4",
+    "anchor": 63.6,
+    "text": "existe um *abrigo seguro* na *Serra Verde*, | a 200 quilômetros dali.",
+    "start": 9.636,
+    "end": 13.611
+   },
+   {
+    "id": "e5",
+    "anchor": 67.6,
+    "text": "As últimas vagas | fecham em *5 dias*.",
+    "start": 14.158,
+    "end": 16.408
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "start": 70,
+  "end": 84,
+  "lines": [
+   {
+    "id": "f1",
+    "anchor": 70.5,
+    "text": "Ele colocou o que restava na mochila | e *saiu a pé*.",
+    "start": 0.03,
+    "end": 2.633
+   },
+   {
+    "id": "f2",
+    "anchor": 75.6,
+    "text": "Estrada vazia, carros abandonados, | e *nenhum sinal de gente*.",
+    "start": 3.275,
+    "end": 7.2
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "start": 84,
+  "end": 100,
+  "lines": [
+   {
+    "id": "g1",
+    "anchor": 84.5,
+    "text": "No terceiro dia de caminhada, | ele encontrou uma *menina sozinha* | dentro de um carro.",
+    "start": 0.03,
+    "end": 4.761
+   },
+   {
+    "id": "g2",
+    "anchor": 89.2,
+    "text": "Ela se chamava *Sofia*, tinha 8 anos | e estava com o *tornozelo torcido*.",
+    "start": 5.316,
+    "end": 10.218
+   },
+   {
+    "id": "g3",
+    "anchor": 93.2,
+    "text": "Os pais dela tinham saído pra procurar água | e *nunca voltaram*.",
+    "start": 10.546,
+    "end": 13.938
+   },
+   {
+    "id": "g4",
+    "anchor": 96.6,
+    "text": "A comida do Gabriel | dava pra *uma pessoa só*.",
+    "start": 14.355,
+    "end": 17.142
+   },
+   {
+    "id": "g5",
+    "anchor": 98.6,
+    "text": "E o abrigo fechava | em *dois dias*.",
+    "start": 17.509,
+    "end": 19.318
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "start": 100,
+  "end": 120,
+  "lines": [
+   {
+    "id": "h1",
+    "anchor": 100.3,
+    "text": "Agora o Gabriel | tem *duas opções*.",
+    "start": 0,
+    "end": 2.286,
+    "est": true
+   },
+   {
+    "id": "h2",
+    "anchor": 102.0,
+    "text": "*Opção 1*: levar a Sofia nas costas, | dividir a comida | e arriscar *não chegar a tempo*.",
+    "start": 2.686,
+    "end": 8.543,
+    "est": true
+   },
+   {
+    "id": "h3",
+    "anchor": 106.0,
+    "text": "*Opção 2*: deixar a comida com ela | e seguir sozinho | pra *garantir a vaga* no abrigo.",
+    "start": 8.943,
+    "end": 14.657,
+    "est": true
+   },
+   {
+    "id": "i1",
+    "anchor": 110.3,
+    "text": "Agora é com vocês. | Comenta *1 ou 2*.",
+    "start": 15.057,
+    "end": 17.486,
+    "est": true
+   },
+   {
+    "id": "i2",
+    "anchor": 112.8,
+    "text": "A opção mais comentada | vai acontecer na *parte 2*.",
+    "start": 17.886,
+    "end": 21.314,
+    "est": true
+   },
+   {
+    "id": "i3",
+    "anchor": 115.8,
+    "text": "Me segue aqui | se quiser ver mais histórias como essa.",
+    "start": 21.714,
+    "end": 25.5,
+    "est": true
+   }
+  ]
+ }
+]
