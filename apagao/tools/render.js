@@ -25,7 +25,7 @@ async function worker(w, browser) {
 }
 (async () => {
   const browser = await chromium.launch();
-  { const pg = await browser.newPage(); await pg.goto('file://' + path.resolve(__dirname, '../index.html') + '?render=1'); N = Math.round(await pg.evaluate(() => window.DUR) * FPS); await pg.close(); }
+  { const pg = await browser.newPage(); await pg.goto('file://' + path.resolve(__dirname, '../index.html') + '?render=1'); N = Math.round(Math.min(+(process.env.MAXT || 1e9), await pg.evaluate(() => window.DUR)) * FPS); await pg.close(); }
   const parts = await Promise.all([...Array(NW).keys()].map(w => worker(w, browser)));
   await browser.close();
   fs.writeFileSync(`${tmp}/list.txt`, parts.map(p => `file '${p}'`).join('\n'));
