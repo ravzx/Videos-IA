@@ -1,0 +1,36 @@
+[
+ {"id": "s1", "start": 0, "end": 6, "lines": [
+  ["a1", 0.3, "Eu comprei um *carro num leilão*, | e ele veio com uma surpresa escondida."]]},
+ {"id": "s2", "start": 6, "end": 26, "lines": [
+  ["b1", 6.4, "Meu nome é Lucas. Eu tinha uma *lanchonete*, e ela fechou: | a porta de aço ficou abaixada, com um papel escrito *fechado*."],
+  ["b2", 11.2, "Com o pouco dinheiro que sobrou, | eu fui num *leilão do Detran*."],
+  ["b3", 16.4, "O Detran é o órgão do governo que cuida dos carros, | e ele *leiloa os carros* que ficaram presos no pátio."],
+  ["b4", 20.8, "Eu levantei a plaquinha, o leiloeiro bateu o martelo, | e esse *sedã prata, ano 2015*, virou meu."]]},
+ {"id": "s3", "start": 26, "end": 46, "lines": [
+  ["c1", 26.3, "Eu levei o carro pra *garagem da minha casa* | e abri o porta-malas."],
+  ["c2", 34.4, "O carpete do porta-malas estava solto. | Embaixo dele tinha uma *tampa de metal*, | presa com *quatro parafusos*."],
+  ["c3", 40.4, "Eu tirei os parafusos, levantei a tampa, | e lá dentro tinha *pacotes de dinheiro* embrulhados em plástico."],
+  ["c4", 43.8, "E, no meio do dinheiro, | tinha um *celular preto, desligado*."]]},
+ {"id": "s4", "start": 46, "end": 66, "lines": [
+  ["d1", 46.6, "Eu levei tudo pro meu quarto | e passei a noite *contando as notas*."],
+  ["d2", 56.6, "Aí eu *liguei o celular* | que estava escondido junto com o dinheiro."],
+  ["d3", 59.4, "Na tela apareceu: *34 chamadas perdidas*. | Alguém estava *desesperado* atrás desse celular."],
+  ["d4", 63.4, "E, nessa hora, | o celular *vibrou na minha mão*."]]},
+ {"id": "s5", "start": 66, "end": 78, "lines": [
+  ["e1", 66.6, "Eu atendi. Do outro lado da linha, | um homem falou bem devagar:"],
+  ["e2", 70.5, "*Esse dinheiro é nosso*. | E a gente *sabe quem você é*."],
+  ["e3", 76.6, "Depois, ele desligou."]]},
+ {"id": "s6", "start": 78, "end": 95, "lines": [
+  ["f1", 78.8, "Eu voltei a contar o dinheiro, *mais rápido*, | tentando pensar no que fazer."],
+  ["f2", 87.1, "E aí eu *travei*."],
+  ["f3", 90.6, "Se eles sabem quem eu sou, | eles sabem *onde eu trabalho*. | E sabem *onde eu moro*."]]},
+ {"id": "s7", "start": 95, "end": 106, "lines": [
+  ["g1", 95.3, "O celular vibrou de novo, | e chegou uma *foto*."],
+  ["g2", 99.7, "Era a *minha lanchonete*, | fotografada de dentro de um carro | parado do outro lado da rua, | com *dois homens* nos bancos da frente."]]},
+ {"id": "s8", "start": 106, "end": 120, "lines": [
+  ["h1", 106.4, "Agora eu tenho *duas escolhas*."],
+  ["h2", 108.2, "*Um*: devolver o dinheiro pra eles, | num *posto de gasolina*, de dia."],
+  ["h3", 111.4, "*Dois*: levar o dinheiro e o celular | pra *Polícia Federal*, | que é a polícia que investiga crime grande."],
+  ["i1", 115.3, "O que você faria no meu lugar? | Comenta: *um ou dois*."],
+  ["i2", 118.2, "Me segue aqui | se quiser ver mais histórias como essa."]]}
+]

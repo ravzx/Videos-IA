@@ -1,0 +1,240 @@
+[
+ {
+  "id": "s1",
+  "start": 0,
+  "end": 6,
+  "lines": [
+   {
+    "id": "a1",
+    "anchor": 0.3,
+    "text": "Eu comprei um *carro num leilão*, | e ele veio com uma surpresa escondida.",
+    "start": 0.0,
+    "end": 3.576
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "start": 6,
+  "end": 26,
+  "lines": [
+   {
+    "id": "b1",
+    "anchor": 6.4,
+    "text": "Meu nome é Lucas. Eu tinha uma *lanchonete*, e ela fechou: | a porta de aço ficou abaixada, com um papel escrito *fechado*.",
+    "start": 0.0,
+    "end": 7.546
+   },
+   {
+    "id": "b2",
+    "anchor": 11.2,
+    "text": "Com o pouco dinheiro que sobrou, | eu fui num *leilão do Detran*.",
+    "start": 8.092,
+    "end": 11.25
+   },
+   {
+    "id": "b3",
+    "anchor": 16.4,
+    "text": "O Detran é o órgão do governo que cuida dos carros, | e ele *leiloa os carros* que ficaram presos no pátio.",
+    "start": 11.889,
+    "end": 17.786
+   },
+   {
+    "id": "b4",
+    "anchor": 20.8,
+    "text": "Eu levantei a plaquinha, o leiloeiro bateu o martelo, | e esse *sedã prata, ano 2015*, virou meu.",
+    "start": 18.135,
+    "end": 24.52
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "start": 26,
+  "end": 46,
+  "lines": [
+   {
+    "id": "c1",
+    "anchor": 26.3,
+    "text": "Eu levei o carro pra *garagem da minha casa* | e abri o porta-malas.",
+    "start": 0.0,
+    "end": 3.495
+   },
+   {
+    "id": "c2",
+    "anchor": 34.4,
+    "text": "O carpete do porta-malas estava solto. | Embaixo dele tinha uma *tampa de metal*, | presa com *quatro parafusos*.",
+    "start": 3.75,
+    "end": 10.205
+   },
+   {
+    "id": "c3",
+    "anchor": 40.4,
+    "text": "Eu tirei os parafusos, levantei a tampa, | e lá dentro tinha *pacotes de dinheiro* embrulhados em plástico.",
+    "start": 10.67,
+    "end": 16.579
+   },
+   {
+    "id": "c4",
+    "anchor": 43.8,
+    "text": "E, no meio do dinheiro, | tinha um *celular preto, desligado*.",
+    "start": 16.741,
+    "end": 20.248
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "start": 46,
+  "end": 66,
+  "lines": [
+   {
+    "id": "d1",
+    "anchor": 46.6,
+    "text": "Eu levei tudo pro meu quarto | e passei a noite *contando as notas*.",
+    "start": 0.0,
+    "end": 3.413
+   },
+   {
+    "id": "d2",
+    "anchor": 56.6,
+    "text": "Aí eu *liguei o celular* | que estava escondido junto com o dinheiro.",
+    "start": 3.959,
+    "end": 6.85
+   },
+   {
+    "id": "d3",
+    "anchor": 59.4,
+    "text": "Na tela apareceu: *34 chamadas perdidas*. | Alguém estava *desesperado* atrás desse celular.",
+    "start": 7.198,
+    "end": 13.235
+   },
+   {
+    "id": "d4",
+    "anchor": 63.4,
+    "text": "E, nessa hora, | o celular *vibrou na minha mão*.",
+    "start": 13.584,
+    "end": 16.068
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "start": 66,
+  "end": 78,
+  "lines": [
+   {
+    "id": "e1",
+    "anchor": 66.6,
+    "text": "Eu atendi. Do outro lado da linha, | um homem falou bem devagar:",
+    "start": 0.0,
+    "end": 4.156
+   },
+   {
+    "id": "e2",
+    "anchor": 70.5,
+    "text": "*Esse dinheiro é nosso*. | E a gente *sabe quem você é*.",
+    "start": 4.319,
+    "end": 7.546
+   },
+   {
+    "id": "e3",
+    "anchor": 76.6,
+    "text": "Depois, ele desligou.",
+    "start": 8.092,
+    "end": 9.334
+   }
+  ]
+ },
+ {
+  "id": "s6",
+  "start": 78,
+  "end": 95,
+  "lines": [
+   {
+    "id": "f1",
+    "anchor": 78.8,
+    "text": "Eu voltei a contar o dinheiro, *mais rápido*, | tentando pensar no que fazer.",
+    "start": 0.0,
+    "end": 3.82
+   },
+   {
+    "id": "f2",
+    "anchor": 87.1,
+    "text": "E aí eu *travei*.",
+    "start": 4.11,
+    "end": 5.039
+   },
+   {
+    "id": "f3",
+    "anchor": 90.6,
+    "text": "Se eles sabem quem eu sou, | eles sabem *onde eu trabalho*. | E sabem *onde eu moro*.",
+    "start": 5.387,
+    "end": 10.681
+   }
+  ]
+ },
+ {
+  "id": "s7",
+  "start": 95,
+  "end": 106,
+  "lines": [
+   {
+    "id": "g1",
+    "anchor": 95.3,
+    "text": "O celular vibrou de novo, | e chegou uma *foto*.",
+    "start": 0.0,
+    "end": 2.461
+   },
+   {
+    "id": "g2",
+    "anchor": 99.7,
+    "text": "Era a *minha lanchonete*, | fotografada de dentro de um carro | parado do outro lado da rua, | com *dois homens* nos bancos da frente.",
+    "start": 3.007,
+    "end": 10.077
+   }
+  ]
+ },
+ {
+  "id": "s8",
+  "start": 106,
+  "end": 120,
+  "lines": [
+   {
+    "id": "h1",
+    "anchor": 106.4,
+    "text": "Agora eu tenho *duas escolhas*.",
+    "start": 0.0,
+    "end": 1.556
+   },
+   {
+    "id": "h2",
+    "anchor": 108.2,
+    "text": "*Um*: devolver o dinheiro pra eles, | num *posto de gasolina*, de dia.",
+    "start": 1.846,
+    "end": 6.037
+   },
+   {
+    "id": "h3",
+    "anchor": 111.4,
+    "text": "*Dois*: levar o dinheiro e o celular | pra *Polícia Federal*, | que é a polícia que investiga crime grande.",
+    "start": 6.676,
+    "end": 12.504
+   },
+   {
+    "id": "i1",
+    "anchor": 115.3,
+    "text": "O que você faria no meu lugar? | Comenta: *um ou dois*.",
+    "start": 12.725,
+    "end": 16.788
+   },
+   {
+    "id": "i2",
+    "anchor": 118.2,
+    "text": "Me segue aqui | se quiser ver mais histórias como essa.",
+    "start": 16.974,
+    "end": 19.737
+   }
+  ]
+ }
+]
