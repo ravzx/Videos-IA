@@ -1,9 +1,4 @@
-O APAGÃO — GABRIEL · roteiro da narração com minutagem (tempo do vídeo final)
-
-Voz usada: Brian (ElevenLabs, grave e calma). As cenas 1 a 7 já estão narradas no vídeo.
-As cenas 8 e 9 (a escolha e a chamada final) ficaram SEM VOZ porque acabou o crédito da ElevenLabs.
-Para completar no CapCut: grave ou gere cada frase abaixo e cole começando no tempo indicado.
-A legenda dessas frases já está no vídeo com legenda, no tempo certo.
+O APAGÃO — GABRIEL · narração com minutagem (tempo do vídeo final). Voz: Brian (ElevenLabs).
 
 --- S1 ---
 0:00.33 → 0:01.43  Esse é o Gabriel.
@@ -22,7 +17,7 @@ A legenda dessas frases já está no vídeo com legenda, no tempo certo.
 0:28.02 → 0:30.38  As pessoas começaram a brigar por comida.
 
 --- S4 ---
-0:31.07 → 0:34.44  O Gabriel trancou a porta de casa e racionou tudo o que tinha:
+0:31.07 → 0:34.43  O Gabriel trancou a porta de casa e racionou tudo o que tinha:
 0:34.55 → 0:37.46  arroz, enlatados e alguns galões de água.
 0:37.58 → 0:39.12  Cada dia, um pouco menos.
 
@@ -45,11 +40,9 @@ A legenda dessas frases já está no vídeo com legenda, no tempo certo.
 1:19.46 → 1:21.27  E o abrigo fechava em dois dias.
 
 --- S8 ---
-1:21.74 → 1:24.02  [FALTA A VOZ] Agora o Gabriel tem duas opções.
-1:24.14 → 1:30.00  [FALTA A VOZ] Opção 1: levar a Sofia nas costas, dividir a comida e arriscar não chegar a tempo.
-1:30.12 → 1:35.83  [FALTA A VOZ] Opção 2: deixar a comida com ela e seguir sozinho pra garantir a vaga no abrigo.
-1:35.95 → 1:38.38  [FALTA A VOZ] Agora é com vocês. Comenta 1 ou 2.
-1:38.50 → 1:41.93  [FALTA A VOZ] A opção mais comentada vai acontecer na parte 2.
-1:42.05 → 1:45.84  [FALTA A VOZ] Me segue aqui se quiser ver mais histórias como essa.
-
-Dica: no CapCut, a fala escrita para a voz usa números por extenso: "Opção um", "Comenta um ou dois", "parte dois".
+1:21.74 → 1:23.72  Agora o Gabriel tem duas opções.
+1:23.84 → 1:29.63  Opção 1: levar a Sofia nas costas, dividir a comida e arriscar não chegar a tempo.
+1:29.75 → 1:35.42  Opção 2: deixar a comida com ela e seguir sozinho pra garantir a vaga no abrigo.
+1:35.54 → 1:38.47  Agora é com vocês. Comenta 1 ou 2.
+1:38.59 → 1:41.77  A opção mais comentada vai acontecer na parte 2.
+1:41.89 → 1:44.62  Me segue aqui se quiser ver mais histórias como essa.

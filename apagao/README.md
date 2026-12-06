@@ -1,6 +1,6 @@
 # O apagão — Gabriel (parte 1)
 
-História de sobrevivência, vertical 1080x1920, 30 fps, ~1:47, narração em terceira pessoa.
+História de sobrevivência, vertical 1080x1920, 30 fps, ~1:46, narração em terceira pessoa.
 
 - `o-apagao.mp4` — com legenda · `o-apagao-sem-legenda.mp4` — sem legenda
 - `index.html` — a mesma animação rodando sozinha no navegador (clique para começar)
@@ -16,6 +16,5 @@ História de sobrevivência, vertical 1080x1920, 30 fps, ~1:47, narração em te
 - `tools/mix.py`: voz + trilha + efeitos, efeitos abaixando quando a voz fala, -14 LUFS.
 - Render: `NODE_PATH=$(npm root -g) node tools/render.js saida.mp4 6` (`NOCAP=1` para sem legenda), depois `python3 tools/mix.py`.
 
-## Pendente
-As cenas 8 e 9 estão sem voz (acabou o crédito da ElevenLabs). Quando houver crédito:
-`python3 tools/voice.py` (gera só a cena 8 e grava o tempo dela), `node tools/build_vo.js`, `./tools/build.sh`, renderizar e mixar de novo.
+## Estilo
+Câmera dentro do lugar (perspectiva 3D simples em `src/world.js`): rua vista do poste, mercado por trás do carro, quarto com paredes e chão, estrada atrás do Gabriel.
